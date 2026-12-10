@@ -1,0 +1,33 @@
+{
+  "name": "Boîte à outils",
+  "short_name": "Boîte à outils",
+  "description": "Outils hors ligne pour l'enseignant : PDF, vidéo, images, PowerPoint, traitement de texte, outils de classe.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "background_color": "#f1f3f7",
+  "theme_color": "#1d2433",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "launch_handler": {"client_mode": "focus-existing"},
+  "file_handlers": [{
+    "action": "./",
+    "accept": {
+      "application/pdf": [".pdf"],
+      "application/vnd.openxmlformats-officedocument.wordprocessingml.document": [".docx", ".dotx"],
+      "application/vnd.oasis.opendocument.text": [".odt"],
+      "application/rtf": [".rtf"],
+      "text/plain": [".txt", ".md"],
+      "application/vnd.openxmlformats-officedocument.presentationml.presentation": [".pptx", ".ppsx"],
+      "application/vnd.ms-powerpoint.presentation.macroEnabled.12": [".pptm"],
+      "image/*": [".png", ".jpg", ".jpeg", ".gif", ".webp", ".bmp"],
+      "video/*": [".mp4", ".webm", ".mkv", ".mov", ".m4v"],
+      "audio/*": [".mp3", ".wav", ".ogg", ".m4a", ".aac", ".flac", ".opus"]
+    }
+  }]
+}
