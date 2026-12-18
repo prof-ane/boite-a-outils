@@ -691,8 +691,6 @@ $("#bHelp").onclick = async () => {
 };
 /* ===== Module IA (facultatif : actif seulement si une clé est saisie) ===== */
 const IA_PROV = {
-  albert:  {name: "Albert (administration française)", fmt: "openai", url: "https://albert.api.etalab.gouv.fr/v1", model: "", key: true,
-            note: "Clé à créer sur albert.playground.etalab.gouv.fr (page « API keys »)."},
   mistral: {name: "Mistral", fmt: "openai", url: "https://api.mistral.ai/v1", model: "mistral-small-latest", key: true,
             note: "Clé sur console.mistral.ai. L'offre gratuite peut réutiliser les textes envoyés."},
   gemini:  {name: "Gemini (Google)", fmt: "gemini", url: "https://generativelanguage.googleapis.com/v1beta", model: "gemini-flash-latest", key: true,
@@ -823,7 +821,7 @@ function iaRefreshBtn() { const b = $("#bIA"); if (b) b.classList.toggle("on", i
 function iaOpenSettings() {
   const dlg = $("#iaDlg"), sel = $("#iaProv"), cfg = iaCfg();
   if (!sel.options.length) for (const [k, v] of Object.entries(IA_PROV)) sel.add(new Option(v.name, k));
-  sel.value = IA_PROV[cfg.p] ? cfg.p : "albert";
+  sel.value = IA_PROV[cfg.p] ? cfg.p : "mistral";
   $("#iaAck").checked = !!cfg.ack;
   const fillFields = () => {
     const p = sel.value, d = IA_PROV[p], s = (cfg.by || {})[p] || {};

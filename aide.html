@@ -345,7 +345,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 <h3>Activer</h3>
 <ol>
 <li>Clique sur le bouton <b>IA</b> en haut à droite.</li>
-<li>Choisis le <b>fournisseur</b> : Albert (administration française), Mistral, Gemini, Claude, OpenAI, ou un serveur privé compatible OpenAI.</li>
+<li>Choisis le <b>fournisseur</b> : Mistral, Gemini, Claude, OpenAI, ou un serveur privé compatible OpenAI.</li>
 <li>Colle ta <b>clé API</b>, puis clique sur <b>Charger la liste</b> et choisis un <b>modèle</b> dans la case « Modèle ».</li>
 <li>Coche la case de confirmation, puis <b>Tester la connexion</b> et <b>Enregistrer</b>. Le bouton IA devient vert quand l'IA est activée.</li>
 </ol>
@@ -358,6 +358,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 <h3>Modifier les instructions données à l'IA</h3>
 <p>Le fichier <code>prompts-ia.txt</code>, placé à côté de <code>index.html</code>, contient les instructions (« prompts ») : la rubrique <code>[general]</code> est envoyée à chaque demande, les autres correspondent aux boutons. Il se modifie avec un éditeur de texte. Si le fichier est absent, des instructions par défaut sont utilisées.</p>
 <p class="attention"><b>Données d'élèves :</b> les textes envoyés quittent l'ordinateur. N'envoie jamais de noms d'élèves, de copies ni de listes de classe. Les offres gratuites de Gemini et de Mistral peuvent réutiliser les textes envoyés. La clé API est gardée en clair dans le navigateur et n'est pas incluse dans la sauvegarde complète : ne l'enregistre pas sur un ordinateur partagé.</p>
+<p class="attention"><b>Albert (administration française)</b> ne peut pas être utilisé ici : son API refuse volontairement les appels directs depuis un navigateur (pas de CORS). Pour Albert, il faut passer par son site (albert.playground.etalab.gouv.fr) en copiant-collant les textes.</p>
 <p class="astuce">Si le test de connexion échoue avec « Connexion impossible », le réseau filtre peut-être le service, ou le serveur n'accepte pas les appels depuis une page web. Vérifie l'adresse et essaie un autre fournisseur.</p>
 </section>
 
