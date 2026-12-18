@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aide — Boîte à outils</title>
+<!--
+=====================================================================
+ COMMENT MODIFIER CE FICHIER (mode d'emploi)
+=====================================================================
+ Ce fichier est un simple texte HTML : ouvre-le avec n'importe quel éditeur de texte
+ (application « Texte » de ChromeOS, Bloc-notes, VS Code…), modifie, enregistre.
+
+ Chaque rubrique ressemble à ceci :
+
+   <section id="mon-outil">
+     <h2>Titre de la rubrique</h2>
+     <p>Un paragraphe.</p>
+     <ul><li>Un point de liste</li></ul>
+   </section>
+
+ Balises utiles :
+   <h2>titre</h2>  <h3>sous-titre</h3>  <p>paragraphe</p>
+   <ul><li>…</li></ul> liste à puces   <ol><li>…</li></ol> liste numérotée
+   <b>gras</b>   <i>italique</i>   <kbd>Ctrl</kbd> pour une touche du clavier
+   <p class="astuce">…</p> encadré vert « astuce »   <p class="attention">…</p> encadré orange
+
+ Pour AJOUTER une rubrique :
+   1. Copie un bloc <section> complet (de <section ...> jusqu'à </section>) et colle-le à l'endroit voulu.
+   2. Donne-lui un identifiant unique : id="mon-id" (lettres minuscules et tirets, sans espace).
+   3. Ajoute une ligne dans le sommaire (<nav>) en haut : <a href="#mon-id">Mon titre</a>
+
+ La recherche en haut de page fonctionne toute seule : elle cherche dans le texte des rubriques.
+ Ne supprime pas les lignes <style> et <script> : elles gèrent la mise en page et la recherche.
+ Après modification, dépose le fichier sur GitHub à côté d'index.html (« Add file » → « Upload files »).
+=====================================================================
+-->
+<style>
+:root{--ink:#1d2433;--muted:#6b7385;--line:#d9dde5;--acc:#2563eb;--bg:#f3f4f7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+header{position:sticky;top:0;z-index:5;background:#1d2433;color:#fff;display:flex;gap:14px;align-items:center;padding:10px 20px}
+header h1{font-size:17px;margin:0;white-space:nowrap}
+header input{flex:1;max-width:420px;padding:8px 12px;border-radius:8px;border:0;font:inherit}
+#count{font-size:13px;color:#c9cfdb}
+.wrap{display:grid;grid-template-columns:240px 1fr;gap:26px;max-width:1100px;margin:0 auto;padding:22px 20px 60px}
+nav{position:sticky;top:64px;align-self:start;max-height:calc(100vh - 80px);overflow:auto;font-size:14.5px}
+nav b{display:block;margin:14px 0 4px;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+nav b:first-child{margin-top:0}
+nav a{display:block;padding:4px 8px;border-radius:6px;color:var(--ink);text-decoration:none}
+nav a:hover{background:#e4e8f0}
+main section{background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px 24px 14px;margin-bottom:18px}
+main h2{font-size:21px;margin:18px 0 6px}
+main h3{font-size:16px;margin:18px 0 4px;color:#334155}
+main p,main li{margin:6px 0}
+main ul,main ol{padding-left:22px}
+kbd{background:#eef0f4;border:1px solid #cdd3de;border-bottom-width:2px;border-radius:5px;padding:0 6px;font:13px ui-monospace,Consolas,monospace}
+.astuce,.attention{border-radius:8px;padding:8px 12px;margin:10px 0}
+.astuce{background:#e8f6ee;border:1px solid #bfe3cd}
+.attention{background:#fdf1e3;border:1px solid #f0cf9f}
+.astuce::before{content:"Astuce : ";font-weight:700}.attention::before{content:"Attention : ";font-weight:700}
+mark{background:#fde68a}
+.hide{display:none}
+#none{display:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}
+footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
+@media (max-width:820px){.wrap{grid-template-columns:1fr}nav{position:static;max-height:none}}
+@media print{header,nav{display:none}.wrap{display:block}main section{break-inside:avoid;border:0}}
+</style></head><body>
+<header><h1>Aide — Boîte à outils</h1><input id="q" type="search" placeholder="Rechercher (ex. surligner, compétences, tirage…)" aria-label="Rechercher dans l'aide"><span id="count"></span></header>
+<div class="wrap">
+<nav>
+  <b>Pour commencer</b>
+  <a href="#demarrer">Démarrer</a>
+  <a href="#fichiers">Ouvrir et enregistrer</a>
+  <a href="#cote">Deux outils côte à côte</a>
+  <b>Outils</b>
+  <a href="#texte">Traitement de texte</a>
+  <a href="#pdf">Lecteur PDF</a>
+  <a href="#atelier">Atelier PDF</a>
+  <a href="#ppt">Lecteur PowerPoint</a>
+  <a href="#media">Lecteur vidéo et audio</a>
+  <a href="#image">Éditeur d'images</a>
+  <b>Pour la classe</b>
+  <a href="#classe">Outils de classe</a>
+  <a href="#qcm">Évaluations et QCM</a>
+  <a href="#schema">Schémas et cartes mentales</a>
+  <a href="#jeux">Mots croisés, mêlés, trous</a>
+  <b>Autres</b>
+  <a href="#ia">Assistant IA (facultatif)</a>
+  <a href="#sauvegarde">Sauvegarde</a>
+  <a href="#faq">Questions fréquentes</a>
+  <a href="#modifier">Modifier cette aide</a>
+</nav>
+<main>
+
+<section id="demarrer">
+<h2>Démarrer</h2>
+<p>La Boîte à outils réunit dix outils dans une seule page (et, si tu le souhaites, un assistant IA : voir la rubrique « Assistant IA »). Elle fonctionne <b>hors ligne</b> : une fois installée, tu peux l'utiliser sans Internet.</p>
+<ul>
+<li>Sur la page d'accueil, la colonne de gauche liste les outils. Un clic sur une carte ouvre l'outil <b>dans un nouvel onglet</b>, en haut de la fenêtre.</li>
+<li>Tu peux ouvrir plusieurs outils en même temps et passer de l'un à l'autre avec les onglets. La croix ✕ d'un onglet le ferme (le programme te prévient si des modifications ne sont pas enregistrées).</li>
+<li>À droite, « Mes fichiers » permet d'ouvrir un dossier ou des fichiers, qui s'ouvrent dans le bon outil.</li>
+</ul>
+<p class="astuce">Le point « ● » devant le nom d'un onglet signale des modifications non enregistrées.</p>
+</section>
+
+<section id="fichiers">
+<h2>Ouvrir et enregistrer des fichiers</h2>
+<h3>Ouvrir</h3>
+<ul>
+<li><b>Ouvrir un dossier</b> (page d'accueil) : choisis par exemple Téléchargements ou une clé USB. La liste des fichiers s'affiche ; un clic sur un fichier l'ouvre dans l'outil adapté (PDF → lecteur PDF, .docx → traitement de texte, vidéo → lecteur vidéo, etc.). La zone « Filtrer » permet de chercher un nom de fichier.</li>
+<li><b>Ouvrir des fichiers</b> : tu choisis un ou plusieurs fichiers.</li>
+<li><b>Glisser-déposer</b> : tu fais glisser des fichiers directement sur la page d'accueil.</li>
+<li>Chaque outil a aussi son propre bouton <b>Ouvrir</b> (ou <kbd>Ctrl</kbd>+<kbd>O</kbd>).</li>
+</ul>
+<h3>Enregistrer</h3>
+<ul>
+<li>Utilise le bouton <b>Enregistrer</b> de l'outil ou <kbd>Ctrl</kbd>+<kbd>S</kbd>.</li>
+<li>Sur ChromeOS, le navigateur peut te demander où placer le fichier : choisis « Téléchargements » ou ton dossier de travail.</li>
+</ul>
+<p class="attention">Les travaux en cours de certains outils (classes, tableau blanc, brouillons d'évaluations…) sont gardés <b>dans le navigateur</b> de cet ordinateur. Ils ne sont pas dans un fichier tant que tu n'as pas fait une sauvegarde (voir la rubrique « Sauvegarde »).</p>
+</section>
+
+<section id="cote">
+<h2>Deux outils côte à côte</h2>
+<p>Quand deux onglets ou plus sont ouverts, le bouton <b>⫼ Côte à côte</b> (en haut à droite) affiche deux outils moitié-moitié : par exemple un PDF à gauche et ton traitement de texte à droite. Si plus de deux onglets sont ouverts, un petit menu te demande lesquels afficher. Le bouton devient « ✕ Fin du côte à côte » pour revenir à l'affichage normal.</p>
+</section>
+
+<section id="texte">
+<h2>Traitement de texte</h2>
+<p>Un traitement de texte qui ouvre et enregistre les fichiers Word (<b>.docx</b>), et aussi .odt, .html, .txt et .md. La barre du haut est organisée en onglets : <b>Fichier, Accueil, Insertion, Mise en page, Outils, Accessibilité</b>, plus un onglet <b>Tableau</b> qui apparaît quand le curseur est dans un tableau. Le bouton <b>Format ▸</b> ouvre un panneau latéral avec des valeurs exactes en centimètres (paragraphe, tableau, image, page).</p>
+
+<h3>Fichier</h3>
+<ul>
+<li><b>Nouveau ▾</b> : document vierge ou modèle (Compte rendu de visite, Fiche de séquence, Fiche d'activité élève, Évaluation avec grille de compétences, Courrier).</li>
+<li><b>Enregistrer</b> (<kbd>Ctrl</kbd>+<kbd>S</kbd>) enregistre en .docx. <b>Enregistrer sous ▾</b> propose Word (.docx), LibreOffice (.odt), PDF (via l'impression), page web (.html) et texte brut (.txt).</li>
+<li><b>Imprimer / PDF</b> (<kbd>Ctrl</kbd>+<kbd>P</kbd>) : pour créer un PDF, choisis « Enregistrer au format PDF » comme imprimante.</li>
+<li><b>Renommer</b> change le nom du document.</li>
+</ul>
+
+<h3>Accueil (mise en forme)</h3>
+<ul>
+<li>Styles et police, taille <b>A+ / A−</b> (<kbd>Ctrl</kbd>+<kbd>]</kbd> / <kbd>Ctrl</kbd>+<kbd>[</kbd>), gras <kbd>Ctrl</kbd>+<kbd>B</kbd>, italique <kbd>Ctrl</kbd>+<kbd>I</kbd>, souligné <kbd>Ctrl</kbd>+<kbd>U</kbd>, barré, exposant, indice, couleur du texte, surlignage, effacer la mise en forme.</li>
+<li><b>Reproduire la mise en forme</b> : un clic pour une fois, double-clic pour plusieurs fois.</li>
+<li>Puces, numérotation, retraits (<kbd>Tab</kbd> / <kbd>Maj</kbd>+<kbd>Tab</kbd>), alignements (<kbd>Ctrl</kbd>+<kbd>L</kbd>, <kbd>E</kbd>, <kbd>R</kbd>, <kbd>J</kbd>), interligne et espacement, fenêtre <b>Paragraphe…</b>.</li>
+<li><b>Appliquer un style</b> : place le curseur dans le paragraphe (ou sélectionne le texte) puis choisis le style dans le menu des styles. « Modifier les styles… » permet de personnaliser les styles.</li>
+</ul>
+
+<h3>Insertion</h3>
+<ul>
+<li>Tableau ▾, Image, Lien (<kbd>Ctrl</kbd>+<kbd>K</kbd>), Saut de page (<kbd>Ctrl</kbd>+<kbd>Entrée</kbd>), Ligne, <b>Lignes d'écriture</b>, Caractères spéciaux, Date, Case à cocher (un clic pour cocher).</li>
+<li><b>Table des matières</b>, <b>Équation</b> (fractions, puissances, racines, symboles ; double-clic sur une équation pour la modifier), <b>Note de bas de page</b>, <b>Légende</b> numérotée avec renvoi, <b>Date auto</b> (se met à jour à l'ouverture, l'enregistrement et l'impression).</li>
+</ul>
+
+<h3>Mise en page</h3>
+<ul>
+<li>Taille de page, Orientation, Marges.</li>
+<li><b>En-tête et pied de page</b> : trois zones (gauche, centre, droite), première page différente, pages paires et impaires différentes, logo, numéros de page.</li>
+<li>Quadrillage : affiche les bordures des tableaux sans bordure.</li>
+</ul>
+
+<h3>Outils</h3>
+<ul>
+<li><b>Rechercher / remplacer</b> (<kbd>Ctrl</kbd>+<kbd>F</kbd> / <kbd>Ctrl</kbd>+<kbd>H</kbd>), <b>Statistiques</b> (mots, temps de lecture, lisibilité, mots fréquents), <b>Plan du document</b>.</li>
+<li><b>Typographie française</b> : espaces insécables avant « ; : ! ? », guillemets « » et apostrophe typographique.</li>
+<li><b>Casse</b> : majuscules, minuscules, etc.</li>
+</ul>
+
+<h3>Accessibilité (élèves en difficulté de lecture, DYS, etc.)</h3>
+<ul>
+<li><b>Lire à voix haute</b> : lit le document (ou la sélection) mot par mot ; la vitesse se règle (Lent, Posé, Normal, Rapide).</li>
+<li><b>Règle de lecture</b> : une bande qui suit la souris ; la flèche à côté règle la hauteur et le masque.</li>
+<li><b>Fond</b> : couleur du papier <i>à l'écran seulement</i> (pas à l'impression).</li>
+<li><b>Adapter pour DYS</b> : police, taille, interligne et espacement adaptés.</li>
+<li><b>Couleurs ▾</b> : syllabes en couleurs (repérage approximatif) ou lettres b, d, p, q en couleurs.</li>
+<li><b>Dictée vocale</b> : tu dictes au micro. <b>Nécessite une connexion Internet.</b></li>
+<li><b>Orthographe</b>, <b>Accessibilité</b> (contrôle : images sans description, titres, contrastes, taille de caractères, justification…) et <b>Lisibilité</b> (indice de lisibilité, phrases et mots trop longs).</li>
+</ul>
+
+<h3>Tableaux</h3>
+<p>Dans un tableau, l'onglet <b>Tableau</b> permet d'ajouter des lignes et colonnes, trier, appliquer un style de tableau et insérer des formules simples. Les cases peuvent être redimensionnées en faisant glisser les bords.</p>
+
+<p class="attention">La mise en page à l'écran est calculée par le navigateur : elle n'est jamais exactement identique à celle de Word. Les sauts de section d'un fichier Word sont convertis en sauts de page. Les formules de tableau sont enregistrées en .docx comme du texte fixe. Les commentaires et le suivi des modifications ne sont pas gérés.</p>
+</section>
+
+<section id="pdf">
+<h2>Lecteur PDF</h2>
+<p>Lire, annoter, signer et fusionner des PDF. Les onglets du haut : <b>Accueil, Annoter, Texte, Pointeur</b>.</p>
+<h3>Accueil</h3>
+<ul>
+<li><b>Ouvrir</b>, <b>Ajouter</b> (ajoute à la fin les pages d'un autre PDF : fusion), <b>Enregistrer</b>, <b>Imprimer</b>.</li>
+<li>Zoom (<kbd>Ctrl</kbd>+<kbd>+</kbd> / <kbd>Ctrl</kbd>+<kbd>−</kbd>), <b>Largeur</b> (ajuste à la largeur), <b>Présenter</b> en plein écran (<kbd>F5</kbd>).</li>
+<li><b>Sélection</b> (<kbd>Échap</kbd>) : lire, sélectionner du texte, déplacer une annotation.</li>
+<li><b>Signature</b> (<kbd>S</kbd>) : clique ou trace un cadre pour la placer. <b>Ma signature…</b> permet de la créer ou la modifier.</li>
+<li>Pivoter la page à gauche ou à droite, supprimer la page.</li>
+</ul>
+<h3>Annoter</h3>
+<ul>
+<li><b>Surligner</b> (<kbd>H</kbd>) : sélectionne les mots à surligner. <b>Marqueur</b> (<kbd>M</kbd>) : surligneur libre, tu passes où tu veux (épaisseur et transparence réglables).</li>
+<li><b>Souligner</b> et <b>Barrer</b> le texte sélectionné.</li>
+<li><b>Stylo</b> (<kbd>D</kbd>) : dessin à main levée, avec Stylo, Feutre ou Crayon, épaisseur réglable, et des formes (ligne, flèche, rectangle, ellipse). <i>Maintiens <kbd>Maj</kbd> pour une ligne droite.</i></li>
+<li><b>Gomme</b> (<kbd>E</kbd>) : mode « Précise » (efface seulement la partie touchée d'un trait) ou « Élément » (efface l'élément entier). Boutons pour effacer tous les surlignages, tous les dessins ou toutes les annotations de la page (annulable).</li>
+</ul>
+<h3>Texte et pointeur</h3>
+<ul>
+<li><b>Texte</b> (<kbd>T</kbd>) : clique pour écrire, clique sur un texte pour le modifier. Police, taille, gras, italique, souligné, couleur.</li>
+<li><b>Laser</b> (<kbd>L</kbd>) et autres pointeurs (halo, point, anneau), taille et longueur de la traînée réglables : utile pour présenter.</li>
+</ul>
+<p class="astuce">Le bouton « Enregistrer » crée le PDF avec les annotations.</p>
+</section>
+
+<section id="atelier">
+<h2>Atelier PDF</h2>
+<p>Pour travailler sur les <b>pages</b> de plusieurs PDF (ou images) : on les voit en miniatures et on les réorganise.</p>
+<ul>
+<li><b>Ajouter</b> (<kbd>Ctrl</kbd>+<kbd>O</kbd>) : des PDF ou des images ; <b>Page blanche</b> insère une page vide.</li>
+<li>Sur les pages sélectionnées : pivoter à gauche ou à droite, <b>dupliquer</b> (<kbd>Ctrl</kbd>+<kbd>D</kbd>), <b>supprimer</b> (<kbd>Suppr</kbd>), annuler (<kbd>Ctrl</kbd>+<kbd>Z</kbd>) et rétablir (<kbd>Ctrl</kbd>+<kbd>Y</kbd>).</li>
+<li>Sélection : <b>Tout</b> (<kbd>Ctrl</kbd>+<kbd>A</kbd>), <b>Aucune</b> (<kbd>Échap</kbd>), <b>Impaires</b>, <b>Paires</b>. Les pages se déplacent à la souris pour changer leur ordre.</li>
+<li><b>Enregistrer le PDF</b> (<kbd>Ctrl</kbd>+<kbd>S</kbd>) ouvre une fenêtre avec plusieurs actions : <b>Enregistrer le PDF</b>, <b>Ouvrir dans le Lecteur PDF</b>, <b>Imprimer</b>, <b>Découper en plusieurs PDF</b>, <b>Convertir en images</b>, <b>Photos et images → PDF</b>, <b>Reconnaître le texte (OCR)</b>, <b>Remplir le formulaire</b> et <b>Compresser</b>.</li>
+<li>Un réglage permet de <b>numéroter les pages</b> (position : en bas au centre, en bas à droite, en haut…).</li>
+</ul>
+<p class="astuce">Pour fusionner deux PDF : « Ajouter » les deux, remets les pages dans l'ordre, puis « Enregistrer le PDF ». Pour un scan sans texte sélectionnable, utilise « Reconnaître le texte (OCR) ».</p>
+</section>
+
+<section id="ppt">
+<h2>Lecteur PowerPoint</h2>
+<p>Ouvre les présentations PowerPoint (.pptx et formats proches) pour les afficher et les présenter, <b>sans modifier le fichier</b>.</p>
+<ul>
+<li><b>Ouvrir</b> (<kbd>Ctrl</kbd>+<kbd>O</kbd>), bouton Miniatures, <b>Notes</b> (notes de l'orateur), <b>Imprimer / PDF</b>.</li>
+<li><b>Présenter</b> depuis le début (<kbd>F5</kbd>) ou <b>Depuis celle-ci</b> (<kbd>Maj</kbd>+<kbd>F5</kbd>).</li>
+<li>En présentation : diapositive suivante <kbd>→</kbd> ou <kbd>Espace</kbd>, précédente <kbd>←</kbd>. Outils : pointeur laser (<kbd>L</kbd>), stylo (<kbd>P</kbd>), surligneur (<kbd>H</kbd>), gomme (<kbd>G</kbd>, clique sur un trait), effacer l'encre de la diapositive (<kbd>E</kbd>), projecteur qui éclaire une zone (<kbd>S</kbd>), loupe ×2 (<kbd>Z</kbd>), écran noir (<kbd>B</kbd>). <kbd>?</kbd> affiche les raccourcis. <kbd>Échap</kbd> quitte.</li>
+</ul>
+<p class="attention">Le rendu peut différer légèrement de PowerPoint (polices, animations, effets).</p>
+</section>
+
+<section id="media">
+<h2>Lecteur vidéo et audio</h2>
+<ul>
+<li><b>Ouvrir</b> (<kbd>Ctrl</kbd>+<kbd>O</kbd>) : un ou plusieurs fichiers vidéo ou audio ; <b>Liste</b> affiche la liste de lecture. Précédent <kbd>P</kbd>, suivant <kbd>N</kbd>, <b>Répéter</b> la liste.</li>
+<li>Lecture / pause : <kbd>Espace</kbd>. Reculer de 10 s : <kbd>J</kbd>. Avancer de 10 s : <kbd>L</kbd>.</li>
+<li><b>Vitesse</b> de 0,5× à 2× (touches <kbd>&lt;</kbd> et <kbd>&gt;</kbd>).</li>
+<li><b>Boucle A-B</b> : 1er clic = début, 2e clic = fin de la boucle, 3e clic = arrêt. Pratique pour répéter un passage.</li>
+<li><b>Sous-titres</b> : ajoute un fichier .srt ou .vtt.</li>
+<li><b>Capture</b> (<kbd>C</kbd>) : enregistre l'image affichée en PNG.</li>
+<li>Image dans l'image, plein écran (<kbd>F</kbd>).</li>
+</ul>
+</section>
+
+<section id="image">
+<h2>Éditeur d'images</h2>
+<ul>
+<li><b>Ouvrir</b> (<kbd>Ctrl</kbd>+<kbd>O</kbd>), <b>Nouveau</b> (image vierge : tailles prédéfinies, fond blanc, transparent ou noir), <b>Enregistrer</b> (<kbd>Ctrl</kbd>+<kbd>S</kbd>, en JPEG ou PNG), copier dans le presse-papiers (<kbd>Ctrl</kbd>+<kbd>Maj</kbd>+<kbd>C</kbd>).</li>
+<li><b>Recadrer</b> (<kbd>C</kbd>), <b>Flouter</b> ou pixeliser une zone (<kbd>B</kbd>) : visages, noms…</li>
+<li>Annoter : crayon (<kbd>P</kbd>), surligneur (<kbd>H</kbd>), flèche (<kbd>A</kbd>), trait (<kbd>L</kbd>), rectangle (<kbd>R</kbd>), ellipse (<kbd>O</kbd>), texte (<kbd>T</kbd>), pastilles numérotées 1, 2, 3… (<kbd>N</kbd>). <kbd>Maj</kbd> donne un angle droit, un carré ou un cercle. <b>Sélection</b> (<kbd>V</kbd>) pour déplacer, modifier ou supprimer une annotation.</li>
+<li>Pivoter, retourner horizontalement ou verticalement, <b>Taille</b> (redimensionner), <b>Réglages</b> (luminosité, contraste, couleurs, filtres : noir et blanc, sépia, négatif, document scanné).</li>
+<li>Zoom : <kbd>Ctrl</kbd>+<kbd>+</kbd>, <kbd>Ctrl</kbd>+<kbd>−</kbd>, <kbd>Ctrl</kbd>+<kbd>0</kbd> (ajuster à la fenêtre), <kbd>Ctrl</kbd>+<kbd>1</kbd> (taille réelle). Barre d'espace maintenue : se déplacer dans l'image.</li>
+</ul>
+<p class="astuce">Pour masquer un nom ou un visage avant de diffuser une image : « Flouter ».</p>
+</section>
+
+<section id="classe">
+<h2>Outils de classe</h2>
+<p>Une barre à gauche donne accès à neuf modules.</p>
+<ul>
+<li><b>Mes classes</b> : crée tes classes, ajoute les élèves (avec photo, si tu le souhaites), importe une classe. Le menu « Classe » en haut des modules choisit la classe active. <b>Tout sauvegarder</b> exporte les données.</li>
+<li><b>Tableau blanc</b> : sélection/déplacement (<kbd>V</kbd>), stylo (<kbd>P</kbd>), surligneur (<kbd>H</kbd>), gomme (<kbd>E</kbd>), ligne (<kbd>L</kbd>), flèche (<kbd>F</kbd>), rectangle (<kbd>R</kbd>), ellipse (<kbd>O</kbd>), texte (<kbd>T</kbd>), insertion d'image. Fonds : blanc, petits carreaux, Seyès, lignes, points… Plusieurs pages, annuler/rétablir, bouton « Enregistrer, ouvrir, exporter ».</li>
+<li><b>Tirage au sort</b> : « Présents » (indique les absents), « Lancer le tirage », « Recommencer le tour » (tout le monde peut à nouveau être tiré). Option son.</li>
+<li><b>Groupes</b> : indique le nombre de groupes puis « Former les groupes ». Copier la liste ou l'imprimer.</li>
+<li><b>Plan de classe</b> : « Modifier les tables » (clic sur une table pour l'enlever ou la remettre), « Placement au hasard », « Vider ».</li>
+<li><b>Oublis et retards</b> : suivi des oublis de matériel et des retards, avec <b>Nouvelle période</b> (les compteurs repartent de zéro, l'historique est conservé), <b>Bilan</b>, et réglages (liste du matériel, seuils d'alerte).</li>
+<li><b>Minuteur</b> (1, 2, 3, 5, 10, 15, 20, 30, 45 min ou durée au choix, +1 min), <b>Chrono</b> (avec « Tour »), <b>Niveau sonore</b> (nécessite d'activer le micro).</li>
+</ul>
+<p class="attention">Les listes d'élèves et les photos sont des <b>données personnelles de mineurs</b> : elles restent dans le navigateur de cet ordinateur. Ne publie pas les sauvegardes et ne les envoie pas sur un site ou un service en ligne.</p>
+</section>
+
+<section id="qcm">
+<h2>Évaluations et QCM</h2>
+<p>Tu saisis les questions <b>une seule fois</b> ; l'outil fabrique le sujet, le corrigé et les variantes. L'écran a trois onglets à gauche : <b>Questions, Annexes, Réglages</b>, et l'aperçu de la feuille à droite.</p>
+<h3>Questions</h3>
+<ul>
+<li>Types : <b>QCM</b> (coche les bonnes réponses), <b>Vrai/Faux</b>, <b>Réponse courte</b>, <b>Développement</b> (nombre de lignes à laisser, réponse attendue pour le corrigé), <b>Appariement</b> et <b>Partie</b> (titre de section).</li>
+<li>Réorganise avec les flèches ▲ ▼ ; « Dupliquer » et « Supprimer » sont dans chaque question.</li>
+<li>Le sujet affiche la numérotation et le barème de chaque question.</li>
+</ul>
+<h3>Réglages</h3>
+<ul>
+<li><b>Type d'évaluation</b> : <b>Classique</b> (points par question) ou <b>Par compétences</b> (voir plus bas).</li>
+<li>Sous-titre, date, durée, note sur…, consignes, cadre « Nom, prénom, classe » et cadre de note.</li>
+<li>Option « Mélanger l'ordre des propositions dans la version B ».</li>
+</ul>
+<h3>Aperçu</h3>
+<ul>
+<li><b>Sujet</b> ou <b>Corrigé</b> ; <b>Deux versions A et B</b> (questions mélangées à l'intérieur de chaque partie) ; <b>Version DYS</b> (gros caractères, interligne élargi).</li>
+<li><b>Imprimer / PDF</b>, ou <b>Ouvrir dans le traitement de texte</b> pour retoucher le sujet avant impression.</li>
+</ul>
+<h3>Évaluation par compétences</h3>
+<ol>
+<li>Dans <b>Réglages</b>, choisis « Par compétences ». Une liste de compétences apparaît : <b>+ Ajouter une compétence</b>, saisis l'intitulé. Cette liste est conservée pour toutes tes évaluations.</li>
+<li>Coche les compétences évaluées dans <i>cette</i> évaluation et indique le <b>barème</b> (points) de chacune. Elles sont numérotées C1, C2…</li>
+<li>Dans chaque question, coche les compétences qu'elle évalue.</li>
+<li>À la fin du sujet, un <b>tableau</b> croise les questions (à gauche) et les compétences (en haut), chacune avec quatre cases : <b>NT</b> (non traitée), <b>I</b> (insuffisant), <b>S</b> (satisfaisant), <b>TS</b> (très satisfaisant). Les compétences non évaluées par une question sont grisées. Une ligne « Note par compétence » et une ligne « Total » terminent le tableau.</li>
+<li><b>Correction à l'écran</b> : clique sur les cases de l'aperçu pour poser les croix, les notes se calculent seules. Chaque niveau vaut une part du barème (réglable dans « Points par niveau » ; valeurs de départ : NT 0, I 0,3, S 0,7, TS 1). Si une compétence est évaluée par plusieurs questions, on prend la moyenne. « Effacer les croix » prépare l'élève suivant (les croix ne sont pas enregistrées).</li>
+</ol>
+<h3>Annexes (documents)</h3>
+<ul>
+<li>Onglet <b>Annexes</b> : « + Image (fichier) », « + Coller une image » (ou <kbd>Ctrl</kbd>+<kbd>V</kbd>, ou glisser-déposer) et « + Texte ». Chaque document a un <b>titre</b> et une <b>source</b> (auteur, titre, date, lien), plus une taille d'impression pour les images.</li>
+<li>Les annexes sont numérotées (Annexe 1, 2…) et placées à la fin du sujet. Dans chaque question, la rubrique « Documents à consulter » ajoute « (voir Annexe 1) ».</li>
+<li>Dans Réglages, une case permet de commencer les annexes sur une nouvelle page.</li>
+</ul>
+<h3>Enregistrer son travail</h3>
+<ul>
+<li>Un brouillon est gardé automatiquement dans le navigateur. Pour le conserver ou le partager : <b>Enregistrer</b> crée un fichier <code>.qcm.json</code> que <b>Ouvrir…</b> recharge. <b>Nouveau</b> repart de zéro.</li>
+<li>Si les annexes contiennent beaucoup d'images, le brouillon automatique peut être trop lourd : un message te demande alors de cliquer sur « Enregistrer ».</li>
+</ul>
+<p class="astuce">Pour faire créer des questions par une IA : demande-lui un QCM, puis recopie-le ici question par question. L'outil ne se connecte à aucune IA.</p>
+</section>
+
+<section id="schema">
+<h2>Schémas et cartes mentales</h2>
+<ul>
+<li><b>Ajouter une forme</b> : rectangle, arrondi, ellipse, losange, texte seul, bulle. Un double-clic sur le fond en crée une.</li>
+<li><b>Relier</b> : sélectionne une forme, puis fais glisser un des points bleus vers une autre forme. Un double-clic sur une flèche permet d'écrire dessus ; le menu « Flèche » règle son style (simple, double, trait, pointillés).</li>
+<li><b>Modifier le texte</b> : double-clic sur la forme (ou <kbd>F2</kbd>). <kbd>Entrée</kbd> valide, <kbd>Maj</kbd>+<kbd>Entrée</kbd> fait un retour à la ligne.</li>
+<li>Couleur de fond (palette), taille du texte A− / A+, gras. <kbd>Suppr</kbd> supprime la sélection.</li>
+<li><b>Carte mentale</b> : « + Enfant » (<kbd>Tab</kbd>) ajoute une idée liée à la forme sélectionnée, « + Frère » (<kbd>Entrée</kbd>) une idée au même niveau. <b>Ranger en arbre</b> ou <b>en étoile</b> met la carte en ordre.</li>
+<li>Molette de la souris : zoom. Clic-glisser sur le fond : déplacer la vue.</li>
+<li><b>Image PNG</b>, <b>Vers le traitement de texte</b> (le schéma est inséré avec un texte alternatif) ou <b>Imprimer / PDF</b>.</li>
+<li><b>Enregistrer</b> crée un fichier <code>.schema.json</code> (à rouvrir avec « Ouvrir… »).</li>
+</ul>
+</section>
+
+<section id="jeux">
+<h2>Mots croisés, mêlés, textes à trous</h2>
+<p>Trois onglets à gauche. Pour chaque fiche, l'aperçu propose la <b>version élève</b> et le <b>corrigé</b>.</p>
+<ul>
+<li><b>Mots croisés</b> : écris un mot par ligne, suivi de « : » et de l'indice (« stress : Réaction face à une contrainte »). La grille se place toute seule ; « Générer une autre grille » en propose une nouvelle. Si un mot ne peut pas se croiser avec les autres, un message l'indique : essaie une autre grille.</li>
+<li><b>Mots mêlés</b> : liste les mots, choisis la taille de la grille et la difficulté (simple : → et ↓ ; moyen : + diagonale ; difficile : toutes directions, y compris à l'envers). La liste des mots à retrouver s'imprime sous la grille.</li>
+<li><b>Texte à trous</b> : colle ton texte, puis choisis les mots cachés : <i>à la main</i> (clic sur un mot dans l'aperçu), <i>un mot sur N</i>, <i>les mots longs</i> ou <i>les mots de ta liste</i>. Option : banque de mots (affichée dans le désordre), première lettre donnée, trous de longueur fixe, gros caractères (DYS).</li>
+<li><b>Imprimer / PDF</b> ou <b>Vers le traitement de texte</b> (la fiche et son corrigé).</li>
+<li><b>Enregistrer</b> crée un fichier <code>.jeux.json</code>.</li>
+</ul>
+</section>
+
+<section id="ia">
+<h2>Assistant IA (facultatif)</h2>
+<p>La Boîte à outils peut s'appuyer sur une IA, <b>seulement si tu saisis ta propre clé API</b>. Sans clé, rien ne change et aucun bouton IA n'apparaît.</p>
+<h3>Activer</h3>
+<ol>
+<li>Clique sur le bouton <b>IA</b> en haut à droite.</li>
+<li>Choisis le <b>fournisseur</b> : Albert (administration française), Mistral, Gemini, Claude, OpenAI, ou un serveur privé compatible OpenAI.</li>
+<li>Colle ta <b>clé API</b>, puis clique sur <b>Charger la liste</b> et choisis un <b>modèle</b> dans la case « Modèle ».</li>
+<li>Coche la case de confirmation, puis <b>Tester la connexion</b> et <b>Enregistrer</b>. Le bouton IA devient vert quand l'IA est activée.</li>
+</ol>
+<p>« Effacer la clé » supprime la clé de cet ordinateur.</p>
+<h3>Où sont les boutons IA ?</h3>
+<ul>
+<li><b>Traitement de texte</b>, onglet <b>IA</b> : <b>Relire le texte</b>, <b>Simplifier la consigne</b>, <b>Adapter pour la lecture</b>, <b>Demande libre…</b>. L'action porte sur le texte sélectionné, ou sur tout le document si rien n'est sélectionné. Le résultat s'affiche dans une fenêtre : tu peux le modifier, le copier, remplacer la sélection ou l'insérer à la fin.</li>
+<li><b>Évaluations et QCM</b>, onglet Questions : <b>Proposer des questions à partir d'un texte</b>. Les questions proposées sont ajoutées comme QCM, à relire et à ajuster (barème, bonnes réponses).</li>
+</ul>
+<h3>Modifier les instructions données à l'IA</h3>
+<p>Le fichier <code>prompts-ia.txt</code>, placé à côté de <code>index.html</code>, contient les instructions (« prompts ») : la rubrique <code>[general]</code> est envoyée à chaque demande, les autres correspondent aux boutons. Il se modifie avec un éditeur de texte. Si le fichier est absent, des instructions par défaut sont utilisées.</p>
+<p class="attention"><b>Données d'élèves :</b> les textes envoyés quittent l'ordinateur. N'envoie jamais de noms d'élèves, de copies ni de listes de classe. Les offres gratuites de Gemini et de Mistral peuvent réutiliser les textes envoyés. La clé API est gardée en clair dans le navigateur et n'est pas incluse dans la sauvegarde complète : ne l'enregistre pas sur un ordinateur partagé.</p>
+<p class="astuce">Si le test de connexion échoue avec « Connexion impossible », le réseau filtre peut-être le service, ou le serveur n'accepte pas les appels depuis une page web. Vérifie l'adresse et essaie un autre fournisseur.</p>
+</section>
+
+<section id="sauvegarde">
+<h2>Sauvegarde</h2>
+<p>Certaines données ne sont pas dans des fichiers mais <b>dans le navigateur</b> de l'ordinateur : tes classes, photos, plans de classe, tableaux blancs, signature, brouillons d'évaluations, de schémas et de jeux. Si le navigateur est réinitialisé ou si tu changes d'ordinateur, elles sont perdues.</p>
+<ul>
+<li>Sur la page d'accueil, <b>Sauvegarde complète → Tout sauvegarder</b> réunit tout dans <b>un seul fichier</b>, à garder sur une clé USB ou dans tes documents.</li>
+<li><b>Restaurer une sauvegarde</b> recharge ce fichier. Attention : les données actuelles de l'appareil sont <b>remplacées</b> par celles de la sauvegarde, et les onglets ouverts sont fermés.</li>
+</ul>
+<p class="attention">Fais une sauvegarde régulièrement (par exemple à chaque vacances). Elle contient des données d'élèves : garde-la dans un endroit sûr et ne la partage pas.</p>
+</section>
+
+<section id="faq">
+<h2>Questions fréquentes</h2>
+<h3>Comment créer un PDF à partir d'un document ?</h3>
+<p>Dans le traitement de texte : <b>Imprimer / PDF</b> (<kbd>Ctrl</kbd>+<kbd>P</kbd>), puis choisis « Enregistrer au format PDF » comme destination.</p>
+<h3>Comment imprimer un sujet d'évaluation ?</h3>
+<p>Dans « Évaluations et QCM » : <b>Imprimer / PDF</b>. Pour A et B, coche « Deux versions A et B » avant d'imprimer.</p>
+<h3>Mon fichier .docx ne ressemble pas exactement à ce que je vois dans Word.</h3>
+<p>C'est normal : la mise en page à l'écran est calculée par le navigateur. Le contenu, les styles et les tableaux sont conservés, mais les sauts de ligne et de page peuvent différer légèrement.</p>
+<h3>Comment mettre à jour la Boîte à outils ?</h3>
+<p>Si elle est installée depuis GitHub, la nouvelle version s'applique à la <b>deuxième ouverture</b> avec une connexion Internet : ferme l'application, rouvre-la, ferme-la, rouvre-la.</p>
+<h3>Où sont gardés mes brouillons ?</h3>
+<p>Dans le navigateur de cet ordinateur (pas dans un fichier). Voir la rubrique « Sauvegarde ».</p>
+<h3>Je ne vois pas une fonction décrite ici.</h3>
+<p>L'aide est mise à jour à la main : elle peut avoir un peu de retard sur la dernière version, ou ta version de la Boîte à outils n'est pas encore à jour (voir ci-dessus).</p>
+</section>
+
+<section id="modifier">
+<h2>Modifier cette aide</h2>
+<p>Cette page est un fichier texte, <code>aide.html</code>, que tu peux ouvrir dans un éditeur de texte. Le <b>mode d'emploi</b> est écrit en commentaire tout en haut du fichier : il explique comment modifier une rubrique, en ajouter une et mettre à jour le sommaire.</p>
+<p>Après modification, dépose le fichier sur GitHub à côté de <code>index.html</code> (« Add file » → « Upload files » → « Commit changes »).</p>
+</section>
+
+<div id="none">Aucun résultat. Essaie un autre mot (ex. « surligner », « compétences », « imprimer »).</div>
+<footer>Aide de la Boîte à outils · mise à jour le 18 décembre 2026</footer>
+</main></div>
+<script>
+const q = document.getElementById("q"), secs = [...document.querySelectorAll("main section")], links = [...document.querySelectorAll("nav a")];
+const norm = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const orig = secs.map(s => s.innerHTML);
+function unmark(s, i) { s.innerHTML = orig[i]; }
+q.addEventListener("input", () => {
+  const t = norm(q.value.trim()); let n = 0;
+  secs.forEach((s, i) => {
+    unmark(s, i);
+    if (!t) { s.classList.remove("hide"); return; }
+    const hit = norm(s.textContent).includes(t);
+    s.classList.toggle("hide", !hit); if (hit) n++;
+    if (hit && t.length > 1) {
+      const w = document.createTreeWalker(s, NodeFilter.SHOW_TEXT), nodes = []; while (w.nextNode()) nodes.push(w.currentNode);
+      for (const nd of nodes) { const nt = norm(nd.nodeValue), k = nt.indexOf(t); if (k < 0 || !nd.parentNode || /^(SCRIPT|STYLE)$/.test(nd.parentNode.tagName)) continue;
+        const r = document.createRange(); r.setStart(nd, k); r.setEnd(nd, k + t.length); const m = document.createElement("mark"); r.surroundContents(m); }
+    }
+  });
+  links.forEach(a => { const id = a.getAttribute("href").slice(1), s = document.getElementById(id); a.classList.toggle("hide", !!t && s && s.classList.contains("hide")); });
+  document.getElementById("none").style.display = t && !n ? "block" : "none";
+  document.getElementById("count").textContent = t ? (n ? n + " rubrique(s)" : "") : "";
+});
+</script></body></html>
