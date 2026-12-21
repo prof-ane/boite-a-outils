@@ -296,7 +296,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 <li>Dans <b>Réglages</b>, choisis « Par compétences ». Une liste de compétences apparaît : <b>+ Ajouter une compétence</b>, saisis l'intitulé. Cette liste est conservée pour toutes tes évaluations.</li>
 <li>Coche les compétences évaluées dans <i>cette</i> évaluation et indique le <b>barème</b> (points) de chacune. Elles sont numérotées C1, C2…</li>
 <li>Dans chaque question, coche les compétences qu'elle évalue.</li>
-<li>À la fin du sujet, un <b>tableau</b> croise les questions (à gauche) et les compétences (en haut), chacune avec quatre cases : <b>NT</b> (non traitée), <b>I</b> (insuffisant), <b>S</b> (satisfaisant), <b>TS</b> (très satisfaisant). Les compétences non évaluées par une question sont grisées. Une ligne « Note par compétence » et une ligne « Total » terminent le tableau.</li>
+<li>Le <b>tableau</b> (à la fin du sujet par défaut ; dans Réglages, « Tableau de compétences » permet de le placer <b>au début, avant les questions</b>) croise les questions (à gauche) et les compétences (en haut), chacune avec quatre cases : <b>NT</b> (non traitée), <b>I</b> (insuffisant), <b>S</b> (satisfaisant), <b>TS</b> (très satisfaisant). Les compétences non évaluées par une question sont grisées. Une ligne « Note par compétence » et une ligne « Total » terminent le tableau.</li>
 <li><b>Correction à l'écran</b> : clique sur les cases de l'aperçu pour poser les croix, les notes se calculent seules. Chaque niveau vaut une part du barème (réglable dans « Points par niveau » ; valeurs de départ : NT 0, I 0,3, S 0,7, TS 1). Si une compétence est évaluée par plusieurs questions, on prend la moyenne. « Effacer les croix » prépare l'élève suivant (les croix ne sont pas enregistrées).</li>
 </ol>
 <h3>Annexes (documents)</h3>
@@ -352,8 +352,9 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 <p>« Effacer la clé » supprime la clé de cet ordinateur.</p>
 <h3>Où sont les boutons IA ?</h3>
 <ul>
-<li><b>Traitement de texte</b>, onglet <b>IA</b> : <b>Relire le texte</b>, <b>Simplifier la consigne</b>, <b>Adapter pour la lecture</b>, <b>Demande libre…</b>. L'action porte sur le texte sélectionné, ou sur tout le document si rien n'est sélectionné. Le résultat s'affiche dans une fenêtre : tu peux le modifier, le copier, remplacer la sélection ou l'insérer à la fin.</li>
+<li><b>Traitement de texte</b>, onglet <b>IA</b> : <b>Relire le texte</b>, <b>Simplifier la consigne</b>, <b>Adapter pour la lecture</b>, <b>Demande libre…</b> et <b>Rédiger à partir d'un prompt…</b> (tu décris le texte voulu, l'IA l'écrit, tu l'insères au curseur ou à la fin). L'action porte sur le texte sélectionné, ou sur tout le document si rien n'est sélectionné. Le résultat s'affiche dans une fenêtre : tu peux le modifier, le copier, remplacer la sélection ou l'insérer à la fin.</li>
 <li><b>Évaluations et QCM</b>, onglet Questions : <b>Proposer des questions à partir d'un texte</b>. Les questions proposées sont ajoutées comme QCM, à relire et à ajuster (barème, bonnes réponses).</li>
+<li><b>Évaluations et QCM</b>, sous chaque champ de texte (énoncé d'une question, texte d'une annexe, consignes) : une ligne <b>✦ IA</b> avec <b>Relire, Simplifier, Adapter, Demande…, Rédiger…</b>. Le résultat remplace le texte du champ ou s'ajoute à la suite, à ton choix.</li>
 </ul>
 <h3>Modifier les instructions données à l'IA</h3>
 <p>Le fichier <code>prompts-ia.txt</code>, placé à côté de <code>index.html</code>, contient les instructions (« prompts ») : la rubrique <code>[general]</code> est envoyée à chaque demande, les autres correspondent aux boutons. Il se modifie avec un éditeur de texte. Si le fichier est absent, des instructions par défaut sont utilisées.</p>

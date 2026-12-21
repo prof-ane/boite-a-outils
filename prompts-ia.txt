@@ -3,7 +3,7 @@
 # Chaque rubrique commence par une ligne [nom] ; le texte qui suit est l'instruction donnée à l'IA.
 # Les lignes qui commencent par # sont des commentaires et sont ignorées.
 # [general] est envoyé avant chaque demande : c'est le « super prompt » (ton, niveau, règles).
-# Les autres rubriques correspondent aux boutons : relire, simplifier, dys, libre, questions.
+# Les autres rubriques correspondent aux boutons : relire, simplifier, dys, libre, rediger (écrire un texte à partir d'une demande), questions.
 # Dans [questions], {n} est remplacé par le nombre de questions demandé. Ne change pas le format Q: / + / - :
 # l'outil Évaluations s'en sert pour créer les questions.
 # Si ce fichier est absent ou si une rubrique est vide, les textes intégrés à la Boîte à outils sont utilisés.
@@ -23,6 +23,9 @@ Adapte le texte ci-dessous pour des élèves en difficulté de lecture : phrases
 
 [libre]
 Applique la demande de l'enseignant au texte fourni. Renvoie uniquement le résultat.
+
+[rediger]
+Rédige le texte demandé par l'enseignant, en français clair adapté à des élèves de lycée professionnel (respecte le niveau ou la longueur s'ils sont précisés). Écris uniquement le texte demandé, sans introduction ni commentaire sur ta réponse. Si la demande porte sur une consigne, un document ou un exercice, respecte le format habituel de ce type de document.
 
 [questions]
 À partir du texte ci-dessous, propose {n} questions de contrôle sur ce texte, adaptées à des élèves de lycée professionnel. Réponds STRICTEMENT dans ce format, sans rien d'autre : un bloc par question, séparés par une ligne vide. Première ligne : Q: suivi de l'énoncé. Puis 4 propositions, une par ligne : + pour une bonne réponse, - pour une mauvaise. Il y a au moins une bonne réponse. Exemple :
