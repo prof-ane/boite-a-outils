@@ -6,6 +6,8 @@
 # Les autres rubriques correspondent aux boutons : relire, simplifier, dys, libre, rediger (écrire un texte à partir d'une demande), questions.
 # Dans [questions], {n} est remplacé par le nombre de questions demandé. Ne change pas le format Q: / + / - :
 # l'outil Évaluations s'en sert pour créer les questions.
+# [proposer] et [deroulement] servent aux fiches de séances ; ne change pas le format E: / T: / O: / M: / D: / A: de [deroulement].
+# [cours_bloc], [cours_reponses] et [cours_plan] servent au Créateur de cours ; garde {quoi}, {format} et {n}, remplis automatiquement.
 # Si ce fichier est absent ou si une rubrique est vide, les textes intégrés à la Boîte à outils sont utilisés.
 # Pour une mise à jour : dépose ce fichier sur GitHub à côté de index.html.
 
@@ -27,6 +29,18 @@ Applique la demande de l'enseignant au texte fourni. Renvoie uniquement le résu
 [rediger]
 Rédige le texte demandé par l'enseignant, en français clair adapté à des élèves de lycée professionnel (respecte le niveau ou la longueur s'ils sont précisés). Écris uniquement le texte demandé, sans introduction ni commentaire sur ta réponse. Si la demande porte sur une consigne, un document ou un exercice, respecte le format habituel de ce type de document.
 
+[proposer]
+À partir des informations de séquence et de séance ci-dessous, rédige uniquement l'élément demandé à la ligne « À rédiger ». Sois concret et bref : 1 à 3 phrases pour un objectif (formulé avec « Être capable de… »), 3 à 6 tirets pour un déroulement, une activité ou une différenciation. N'invente ni code ni intitulé de référentiel. Renvoie uniquement le texte, sans titre ni commentaire.
+
+[deroulement]
+À partir des informations ci-dessous, propose le déroulement d'une séance de {n} minutes en 3 à 6 étapes, réaliste pour des élèves de lycée professionnel ; la somme des durées fait {n}. N'invente ni code ni intitulé de référentiel. Réponds STRICTEMENT dans ce format, sans rien d'autre, avec une ligne vide entre les étapes :
+E: nom de l'étape
+T: durée en minutes (nombre seul)
+O: organisation (individuel, binômes, groupes, collectif)
+M: matériel (ou un tiret)
+D: déroulement et consignes données aux élèves
+A: activité des élèves et différenciation
+
 [questions]
 À partir du texte ci-dessous, propose {n} questions de contrôle sur ce texte, adaptées à des élèves de lycée professionnel. Réponds STRICTEMENT dans ce format, sans rien d'autre : un bloc par question, séparés par une ligne vide. Première ligne : Q: suivi de l'énoncé. Puis 4 propositions, une par ligne : + pour une bonne réponse, - pour une mauvaise. Il y a au moins une bonne réponse. Exemple :
 Q: Quel organe pompe le sang ?
@@ -34,3 +48,16 @@ Q: Quel organe pompe le sang ?
 - Le foie
 - Le poumon
 - L'estomac
+
+[cours_bloc]
+À partir du cours, du texte ou du sujet fourni, prépare pour des élèves de lycée professionnel : {quoi}. Si un cours ou un texte est fourni, appuie-toi uniquement sur lui et n'ajoute pas d'information qui n'y figure pas. Sinon, reste sur des connaissances établies et n'invente ni chiffre, ni date, ni source. Réponds STRICTEMENT dans ce format, sans titre, sans numérotation ni commentaire :
+{format}
+
+[cours_reponses]
+Pour chaque question numérotée ci-dessous, donne la réponse attendue d'un élève de lycée professionnel, en une à trois phrases. Appuie-toi d'abord sur le cours fourni. Si le cours ne permet pas de répondre, écris « À vérifier : » puis ta proposition. Réponds STRICTEMENT dans ce format, une ligne par question, sans recopier la question :
+1: la réponse
+2: la réponse
+
+[cours_plan]
+Prépare la trame d'un cours pour des élèves de lycée professionnel, en {n} partie(s), avec des phrases courtes et un vocabulaire expliqué. Si un texte est fourni, appuie-toi uniquement sur lui. N'invente ni chiffre, ni date, ni source, ni intitulé de référentiel. Réponds STRICTEMENT avec les étiquettes ci-dessous, chacune en début de ligne, dans cet ordre, sans rien d'autre ; répète PARTIE et ce qui la suit pour chaque partie :
+{format}

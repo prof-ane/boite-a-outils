@@ -70,6 +70,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
   <b>Pour commencer</b>
   <a href="#demarrer">Démarrer</a>
   <a href="#fichiers">Ouvrir et enregistrer</a>
+  <a href="#biblio">Retrouver ses travaux</a>
   <a href="#cote">Deux outils côte à côte</a>
   <b>Outils</b>
   <a href="#texte">Traitement de texte</a>
@@ -83,6 +84,8 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
   <a href="#qcm">Évaluations et QCM</a>
   <a href="#schema">Schémas et cartes mentales</a>
   <a href="#jeux">Mots croisés, mêlés, trous</a>
+  <a href="#fiches">Fiches séances et séquences</a>
+  <a href="#cours">Créateur de cours</a>
   <b>Autres</b>
   <a href="#ia">Assistant IA (facultatif)</a>
   <a href="#sauvegarde">Sauvegarde</a>
@@ -93,10 +96,10 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 
 <section id="demarrer">
 <h2>Démarrer</h2>
-<p>La Boîte à outils réunit dix outils dans une seule page (et, si tu le souhaites, un assistant IA : voir la rubrique « Assistant IA »). Elle fonctionne <b>hors ligne</b> : une fois installée, tu peux l'utiliser sans Internet.</p>
+<p>La Boîte à outils réunit douze outils dans une seule page (et, si tu le souhaites, un assistant IA : voir la rubrique « Assistant IA »). Elle fonctionne <b>hors ligne</b> : une fois installée, tu peux l'utiliser sans Internet.</p>
 <ul>
 <li>Sur la page d'accueil, la colonne de gauche liste les outils. Un clic sur une carte ouvre l'outil <b>dans un nouvel onglet</b>, en haut de la fenêtre.</li>
-<li>Tu peux ouvrir plusieurs outils en même temps et passer de l'un à l'autre avec les onglets. La croix ✕ d'un onglet le ferme (le programme te prévient si des modifications ne sont pas enregistrées).</li>
+<li>Tu peux ouvrir plusieurs outils en même temps et passer de l'un à l'autre avec les onglets. La croix ✕ d'un onglet le ferme (le programme te prévient si un document n'est pas enregistré ; les évaluations, séquences, schémas et jeux sont conservés tout seuls).</li>
 <li>À droite, « Mes fichiers » permet d'ouvrir un dossier ou des fichiers, qui s'ouvrent dans le bon outil.</li>
 </ul>
 <p class="astuce">Le point « ● » devant le nom d'un onglet signale des modifications non enregistrées.</p>
@@ -106,7 +109,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 <h2>Ouvrir et enregistrer des fichiers</h2>
 <h3>Ouvrir</h3>
 <ul>
-<li><b>Ouvrir un dossier</b> (page d'accueil) : choisis par exemple Téléchargements ou une clé USB. La liste des fichiers s'affiche ; un clic sur un fichier l'ouvre dans l'outil adapté (PDF → lecteur PDF, .docx → traitement de texte, vidéo → lecteur vidéo, etc.). La zone « Filtrer » permet de chercher un nom de fichier.</li>
+<li><b>Ouvrir un dossier</b> (page d'accueil) : choisis par exemple Téléchargements ou une clé USB. La liste des fichiers s'affiche ; un clic sur un fichier l'ouvre dans l'outil adapté (PDF → lecteur PDF, .docx → traitement de texte, vidéo → lecteur vidéo, <code>.qcm.json</code> → évaluations, <code>.fiches.json</code> → fiches, etc.). La zone « Filtrer » permet de chercher un nom de fichier.</li>
 <li><b>Ouvrir des fichiers</b> : tu choisis un ou plusieurs fichiers.</li>
 <li><b>Glisser-déposer</b> : tu fais glisser des fichiers directement sur la page d'accueil.</li>
 <li>Chaque outil a aussi son propre bouton <b>Ouvrir</b> (ou <kbd>Ctrl</kbd>+<kbd>O</kbd>).</li>
@@ -116,7 +119,18 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 <li>Utilise le bouton <b>Enregistrer</b> de l'outil ou <kbd>Ctrl</kbd>+<kbd>S</kbd>.</li>
 <li>Sur ChromeOS, le navigateur peut te demander où placer le fichier : choisis « Téléchargements » ou ton dossier de travail.</li>
 </ul>
-<p class="attention">Les travaux en cours de certains outils (classes, tableau blanc, brouillons d'évaluations…) sont gardés <b>dans le navigateur</b> de cet ordinateur. Ils ne sont pas dans un fichier tant que tu n'as pas fait une sauvegarde (voir la rubrique « Sauvegarde »).</p>
+<p class="attention">Les travaux en cours de certains outils (classes, tableau blanc, évaluations, séquences, schémas, jeux…) sont gardés <b>dans le navigateur</b> de cet ordinateur. Ils ne sont pas dans un fichier tant que tu n'as pas fait une sauvegarde (voir la rubrique « Sauvegarde »).</p>
+</section>
+
+<section id="biblio">
+<h2>Retrouver ses travaux (bibliothèque)</h2>
+<p>Dans <b>Créateur de cours</b>, <b>Fiches séances et séquences</b>, <b>Évaluations et QCM</b>, <b>Schémas</b> et <b>Mots croisés, mêlés, trous</b>, tout ce que tu crées est conservé automatiquement. Le bouton <b>« Mes séquences »</b>, « Mes évaluations », « Mes schémas » ou « Mes fiches de jeux » ouvre la liste.</p>
+<ul>
+<li><b>Ouvrir</b> reprend un travail ; <b>Dupliquer</b> en fait une copie (pratique d'une année ou d'une classe à l'autre) ; <b>Supprimer</b> demande de cliquer une seconde fois pour confirmer.</li>
+<li><b>Nouveau</b> commence un travail vierge : le précédent reste dans la liste.</li>
+<li><b>Enregistrer</b> crée un fichier, pour le copier sur une clé ou le donner à un collègue. <b>Ouvrir…</b> recharge ce fichier. S'il diffère de la version de ta liste, il est ouvert à part : rien n'est écrasé.</li>
+</ul>
+<p class="attention">La liste est propre à cet ordinateur et à ce navigateur. Pour ne rien perdre en cas de panne ou de réinitialisation, fais régulièrement <b>Tout sauvegarder</b> (page d'accueil).</p>
 </section>
 
 <section id="cote">
@@ -179,6 +193,29 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 <p>Dans un tableau, l'onglet <b>Tableau</b> permet d'ajouter des lignes et colonnes, trier, appliquer un style de tableau et insérer des formules simples. Les cases peuvent être redimensionnées en faisant glisser les bords.</p>
 
 <p class="attention">La mise en page à l'écran est calculée par le navigateur : elle n'est jamais exactement identique à celle de Word. Les sauts de section d'un fichier Word sont convertis en sauts de page. Les formules de tableau sont enregistrées en .docx comme du texte fixe. Les commentaires et le suivi des modifications ne sont pas gérés.</p>
+<h3>Documents venant de Word</h3>
+<ul>
+<li>Les images, zones de texte et formes placées librement dans Word restent à leur place, avec le texte autour. Pour les déplacer, les redimensionner ou changer leur aspect, voir « Images et objets » ci-dessous.</li>
+<li>À l'enregistrement en .docx, ces objets sont réécrits tels que Word les avait créés, ainsi que le numéro de page encadré.</li>
+<li>L'affichage est très proche de Word, sans être toujours identique : les documents complexes (colonnes, SmartArt, graphiques Word) peuvent encore différer. Pour un document important, garde l'original et utilise « Enregistrer sous… ».</li>
+</ul>
+<h3>Images et objets : taille, position, habillage</h3>
+<ul>
+<li><b>Sélectionner</b> : clique sur l'image ou la forme. Pour une zone de texte, clique sur son <b>bord</b> (un clic à l'intérieur permet d'écrire). <kbd>Maj</kbd>+clic ajoute un objet à la sélection, par exemple un QR code et son cadre.</li>
+<li><b>Redimensionner</b> : les poignées des coins gardent les proportions d'une image, celles des côtés l'étirent. La taille s'affiche en cm. Pour une zone de texte, le coin change librement largeur et hauteur (<kbd>Maj</kbd> pour garder les proportions).</li>
+<li><b>Déplacer</b> : fais glisser l'objet, y compris vers une autre page. Des repères roses apparaissent quand il s'aligne avec une marge, le centre de la page ou un autre objet (<kbd>Alt</kbd> les désactive, <kbd>Maj</kbd> garde la direction). Les flèches du clavier le déplacent finement. Une image placée dans le texte passe automatiquement en habillage « Carré » quand tu la fais glisser.</li>
+<li><b>Pivoter</b> : poignée ronde au-dessus de l'objet (<kbd>Maj</kbd> : par pas de 15°), ou menu « Pivoter ».</li>
+<li><b>Habillage</b> : <i>Aligné sur le texte</i>, <i>Carré</i> (le texte passe autour), <i>Haut et bas</i>, <i>Devant le texte</i>, <i>Derrière le texte</i>. En « Carré », le texte passe d'un seul côté de l'objet, alors que Word peut le répartir des deux côtés.</li>
+<li><b>Aligner</b> et <b>Ordre</b> : par rapport aux marges pour un seul objet, entre eux si plusieurs sont sélectionnés (« Répartir » à partir de trois) ; premier plan ou arrière-plan.</li>
+<li><b>Format…</b> ouvre le panneau de droite : dimensions exactes, bordure, coins arrondis, fond, ombre, transparence, luminosité, contraste. « Retirer les effets » annule tout d'un coup.</li>
+<li>Tout est enregistré dans le .docx avec les réglages de Word. <kbd>Ctrl</kbd>+<kbd>Z</kbd> annule chaque action.</li>
+</ul>
+<h3>Ajouter une police</h3>
+<ul>
+<li>Menu des polices → <b>＋ Ajouter une police…</b>, puis choisis le fichier (.ttf, .otf, .woff2) ou l'archive .zip téléchargée. Les documents qui utilisent cette police s'affichent alors avec elle.</li>
+<li>La police reste dans ce navigateur, sur cet ordinateur : elle n'est ni publiée, ni incluse dans « Tout sauvegarder ». À refaire sur chaque ordinateur. Vérifie que sa licence te permet de l'utiliser.</li>
+<li>Sans la vraie police <b>Aptos</b> (celle de Word depuis 2023), une police de remplacement aux mêmes largeurs est utilisée : les lignes se coupent presque aux mêmes endroits. Elle est dérivée de Hanken Grotesk (© 2021 The Hanken Grotesk Project Authors, licence libre SIL OFL 1.1).</li>
+</ul>
 </section>
 
 <section id="pdf">
@@ -307,10 +344,9 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 </ul>
 <h3>Enregistrer son travail</h3>
 <ul>
-<li>Un brouillon est gardé automatiquement dans le navigateur. Pour le conserver ou le partager : <b>Enregistrer</b> crée un fichier <code>.qcm.json</code> que <b>Ouvrir…</b> recharge. <b>Nouveau</b> repart de zéro.</li>
-<li>Si les annexes contiennent beaucoup d'images, le brouillon automatique peut être trop lourd : un message te demande alors de cliquer sur « Enregistrer ».</li>
+<li>Chaque évaluation est conservée automatiquement dans <b>Mes évaluations</b> (voir « Retrouver ses travaux »). <b>Enregistrer</b> crée en plus un fichier <code>.qcm.json</code>.</li>
 </ul>
-<p class="astuce">Pour faire créer des questions par une IA : demande-lui un QCM, puis recopie-le ici question par question. L'outil ne se connecte à aucune IA.</p>
+<p class="astuce">Une évaluation peut être liée à une séance : voir « Fiches séances et séquences ». Pour faire proposer des questions par une IA, voir « Assistant IA ».</p>
 </section>
 
 <section id="schema">
@@ -339,13 +375,92 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 </ul>
 </section>
 
+<section id="fiches">
+<h2>Fiches séances et séquences</h2>
+<p>Prépare une fiche de séquence et les fiches de séances qui lui sont rattachées, sur le modèle de tes fiches vierges (format paysage).</p>
+<ul>
+<li><b>Σ Séquence</b> (en haut à gauche) : titre, classe / diplôme, discipline / module, objectifs généraux, compétences et savoirs du référentiel visés, bilan. Le nombre de séances se calcule tout seul.</li>
+<li><b>+ Ajouter une séance</b> : titre, objectif, compétences, matériel, organisation, bilan, puis les <b>étapes</b>. Les boutons <i>Accroche, Recherche, Mise en commun, Synthèse, Application, Évaluation, Remédiation</i> ajoutent une étape déjà nommée, avec une organisation proposée (modifiable). Survole un bouton pour un rappel ; l'<i>aide-mémoire</i> en haut de la liste résume les phases. « + Étape libre » ajoute une ligne vide. Chaque étape se monte, se descend, se duplique ou se supprime.</li>
+<li><b>Fiche de séquence liée aux séances</b> : chaque séance apparaît automatiquement comme une ligne du tableau (durée = somme des étapes, objectifs, matériel, déroulement = liste des étapes, bilan). <b>Clique sur une ligne</b> pour ouvrir la fiche de la séance ; dans la séance, les liens « ← Fiche de la séquence », « ◀ / ▶ » permettent de circuler. Les boutons <b>S1, S2…</b> au-dessus de l'aperçu font de même.</li>
+<li>Pour changer le texte d'une ligne de la fiche de séquence, ouvre « Texte dans la fiche de la séquence (facultatif) » dans la séance.</li>
+<li>La durée d'une séance vaut la somme des durées des étapes ; écris une durée dans le champ « Durée totale » pour la remplacer.</li>
+<li>Réorganise les séances avec « ↑ Monter / ↓ Descendre » ; « ⧉ Dupliquer » copie une séance et ses étapes.</li>
+<li>Case « Tout afficher / imprimer » : séquence puis toutes les séances, une par page. <b>Imprimer / PDF</b> imprime en paysage ; <b>Vers le traitement de texte</b> envoie toutes les fiches, en paysage, pour les retoucher ou les enregistrer au format Word (.docx).</li>
+<li><b>Évaluation associée</b> : dans une séance, « + Créer une évaluation » en prépare une à son nom, « Lier une évaluation existante… » en choisit une dans « Mes évaluations ». Son titre apparaît sur la fiche ; un clic dessus l'ouvre. Retirer le lien ne supprime pas l'évaluation.</li>
+<li><b>Libellés des fiches</b> (en bas de la liste de gauche) : tous les intitulés (« Classe / diplôme », « Discipline / module », « Compétences et savoirs du référentiel visés », titres des colonnes…) peuvent être remplacés. Le champ vide garde l'intitulé par défaut, qui est adapté au lycée professionnel. Tes intitulés sont repris dans les nouvelles séquences. « Rétablir tous les intitulés par défaut » annule tes changements.</li>
+<li>Chaque séquence est conservée automatiquement dans <b>Mes séquences</b> (voir « Retrouver ses travaux »). <b>Enregistrer</b> crée en plus un fichier <code>.fiches.json</code>.</li>
+</ul>
+</section>
+
+<section id="cours">
+<h2>Créateur de cours</h2>
+<p>Compose un cours en empilant des <b>blocs</b>. La colonne de gauche sert à les remplir, l'aperçu de droite montre les vraies pages A4 : ce que tu vois est ce qui s'imprime.</p>
+<h3>Commencer</h3>
+<ul>
+<li><b>Nouveau</b> propose des points de départ (cours avec page de présentation, cours simple, fiche d'activités, page blanche) et tes propres modèles.</li>
+<li>Case <b>« Page de présentation (QQOQCP) »</b> : ajoute ou retire, en tête du cours, une page avec une image ou une BD, une situation écrite et le tableau QQOQCP. Le bandeau du cours passe à la page suivante. Si tu décoches la case, la page est gardée de côté : recoche pour la retrouver. Dans le QQOQCP, tu peux renommer, retirer, ajouter des questions et choisir le nombre de lignes.</li>
+<li><b>＋ Ajouter un bloc</b> ouvre une fenêtre de vignettes, rangées en huit catégories : structurer, apporter un contenu, questionner, compléter et jouer, associer et classer, analyser, lire des données, échanger et faire le point. Tu peux aussi <b>rechercher</b> un mot (« causes », « jeu », « vidéo ») et valider avec Entrée. Les blocs que tu ajoutes le plus souvent apparaissent en haut, dans « Mes habituels ». Le bloc se place après celui qui est sélectionné.</li>
+<li><b>Encadré</b> (dans « Structurer ») : un seul bloc pour l'introduction, la problématique, les objectifs, la situation, la définition, la méthode, l'attention, « À retenir » et le devoir maison. Choisis le <b>type</b> dans ses réglages : le titre, la couleur et le style suivent, et tout reste modifiable. « Cadre libre » te laisse écrire le titre que tu veux.</li>
+</ul>
+<h3>Les activités</h3>
+<ul>
+<li><b>Associer et classer</b> : appariement, remettre dans l'ordre, classer dans des colonnes, chasser l'intrus, étiquettes à découper. Tu écris la bonne réponse, l'outil mélange ; « Mélanger autrement » change l'ordre.</li>
+<li><b>Analyser</b> : QQOQCP, étude de cas guidée, processus d'apparition d'un dommage (PAD), diagramme d'Ishikawa, arbre des causes, trouver les erreurs.
+<ul>
+<li><b>PAD</b> : décoche « Avec l'événement déclencheur » pour la version simplifiée de 2nde. Pour chaque case, « Donné à l'élève » l'affiche déjà remplie. Les mesures de prévention sont en option.</li>
+<li><b>PAD + Ishikawa</b> ajoute les deux à la suite. Si tu ne remplis pas le problème de l'Ishikawa, il reprend le dommage du PAD placé avant. Il reste caché à l'élève s'il est à trouver dans le PAD.</li>
+<li><b>Arbre des causes</b> : le premier fait est le dommage. Un fait de niveau 2 est une cause du fait de niveau 1 écrit au-dessus de lui.</li>
+<li><b>Trouver les erreurs</b> : écris <code>[[l'erreur|la correction]]</code> dans le texte. L'élève ne voit que l'erreur.</li>
+</ul></li>
+<li><b>Lire des données</b> : graphique (barres, courbe, secteurs) à lire, à recopier dans un tableau ou à tracer ; frise chronologique, avec des dates ou des événements à trouver.</li>
+<li><b>Échanger et faire le point</b> : fiche vidéo avec QR code, débat, autoévaluation, ticket de sortie.</li>
+<li><b>Choisir les activités affichées…</b>, en bas de cette fenêtre, masque celles que tu n'utilises pas. Tes cours qui les contiennent ne changent pas, et tu peux les faire revenir quand tu veux.</li>
+</ul>
+<h3>Agencer les pages</h3>
+<ul>
+<li>Clique sur un bloc dans l'aperçu, puis glisse <b>« ⠿ Déplacer »</b>. La barre orange montre où il va se poser : au-dessus ou en dessous d'un autre bloc, ou <b>à sa gauche / à sa droite</b> (vise le bord) pour les mettre côte à côte, jusqu'à quatre. Dans la liste de gauche, la poignée ⠿ et les flèches ↑ ↓ changent aussi l'ordre.</li>
+<li>La <b>poignée verte</b> au bord droit change la largeur du bloc.</li>
+<li>Dans chaque bloc, <b>« Disposition dans la page »</b> règle la place, la largeur, les espaces, le cadre, l'alignement, et si le bloc apparaît dans toutes les versions, seulement chez l'élève ou seulement chez le prof.</li>
+<li><b>Rogner une image</b> : bouton « Rogner… » dans le bloc, ou double-clic sur l'image dans l'aperçu. Tire les coins ou les bords, ou choisis un format (carré, 4:3, 16:9, portrait). L'image d'origine est gardée : « Rogner… » puis « Image entière » la remet en entier.</li>
+<li>Les blocs se suivent dans la page. Pour poser une image au millimètre près ou par-dessus du texte, envoie le cours dans le traitement de texte.</li>
+<li><b>↶ ↷</b> annulent et rétablissent.</li>
+</ul>
+<h3>Titres, polices et couleurs</h3>
+<p><b>Bandeau</b> : le style « Illustration + carré avec le numéro » place une image longue et peu haute à gauche, le numéro du chapitre dans un carré à droite, et le titre du cours en dessous. L'image garde ses proportions ; si elle ne remplit pas la bande, le reste est blanc. Pour la remplir, clique sur « Rogner… » puis « Format du bandeau ». Les autres styles écrivent le titre dans le bandeau, avec une petite image à côté.</p>
+<p>L'onglet <b>« Titres et mise en page »</b> s'applique à tout le cours : police, taille, couleur et numérotation de chaque niveau de titre, police du texte, lignes de réponse, marges, haut et bas de page, sens de la page. « Noir et blanc » retire les fonds de couleur pour la photocopieuse. Les polices que tu as ajoutées dans le traitement de texte sont proposées ici aussi.</p>
+<h3>Version élève, prof, adaptée</h3>
+<ul>
+<li>Les boutons au-dessus de l'aperçu montrent la <b>version élève</b>, la <b>version prof</b> (réponses en vert, notes pour le prof) ou la <b>version adaptée</b> (police, taille et espacements plus lisibles). L'impression et l'envoi vers le traitement de texte prennent la version affichée.</li>
+<li><b>Cacher un mot</b> : sélectionne-le puis clique sur « Trou » (textes, encadrés, documents, questions) ou « Cacher / montrer le mot sélectionné » (texte à trous). Il devient un trait chez l'élève.</li>
+<li><b>Schéma à compléter</b> : choisis une image et clique dessus pour poser les légendes, ou prends un de « Mes schémas » et coche les cases à faire compléter.</li>
+<li><b>QR code</b> (bloc « QR code » et « Fiche vidéo ») : colle le lien, le QR code se fabrique tout seul, sans Internet. <b>Clique dessus dans l'aperçu</b> pour ouvrir la page dans un nouvel onglet. Il reste cliquable dans le PDF : pratique pour un cours déposé sur l'ENT. Dans le traitement de texte, c'est le titre de la vidéo qui porte le lien. Vérifie-le avec un téléphone avant de photocopier.</li>
+</ul>
+<h3>L'assistant IA dans le cours</h3>
+<p>Ces boutons n'apparaissent que si l'IA est activée (bouton « IA » en haut à droite).</p>
+<ul>
+<li><b>✦ Assistant IA</b>, à côté de « Ajouter un bloc » : crée une <b>trame de cours complète</b> (situation, QQOQCP, problématique, parties, questions avec réponses, à retenir) ou ajoute une activité déjà remplie. La trame se lance aussi depuis « Nouveau ».</li>
+<li><b>✦ Remplir avec l'IA…</b>, dans un bloc : prépare son contenu à partir de ton cours, d'un sujet ou d'un texte collé. Tu choisis le nombre et le niveau des élèves.</li>
+<li><b>✦ Proposer les réponses</b> : complète la version prof des questions, du QQOQCP, de l'étude de cas et de la fiche vidéo.</li>
+<li><b>Barre ✦ IA</b> sous un champ de texte : Relire, Simplifier, Demande…, Rédiger…. Le remplacement retire le gras et les couleurs du champ ; ↶ permet de revenir en arrière.</li>
+<li>La réponse s'affiche d'abord dans une fenêtre où tu peux la corriger. Garde le format des lignes (<code>Q:</code>, <code>R:</code>…), l'outil s'en sert pour remplir le bloc.</li>
+<li><b>Ce qui est envoyé</b> : les titres, textes, encadrés, documents et tableaux du cours. Les images, les notes prof et les réponses ne partent pas. N'écris pas de noms d'élèves.</li>
+<li>L'IA peut se tromper : colle si possible un <b>texte de référence</b>, et vérifie les faits, les dates et les réponses. Elle ne remplit ni le graphique, pour ne pas inventer de chiffres, ni les images. Pour une vidéo, colle sa transcription ou ton résumé : elle ne la regarde pas.</li>
+</ul>
+<h3>Garder et réutiliser</h3>
+<ul>
+<li><b>Mes cours</b> : tout est conservé automatiquement (voir « Retrouver ses travaux »). <b>Enregistrer</b> crée en plus un fichier <code>.cours.json</code>.</li>
+<li><b>Modèle…</b> : garde ta présentation (blocs vides, polices, couleurs) ou tout le cours, pour le retrouver avec « Nouveau ».</li>
+<li><b>Vers le traitement de texte</b> : le cours s'ouvre pour être retouché ou enregistré en .docx. Les encadrés et les blocs côte à côte deviennent des tableaux, les coupures de page peuvent bouger un peu, et les retouches faites là-bas ne reviennent pas dans le Créateur de cours.</li>
+</ul>
+</section>
+
 <section id="ia">
 <h2>Assistant IA (facultatif)</h2>
 <p>La Boîte à outils peut s'appuyer sur une IA, <b>seulement si tu saisis ta propre clé API</b>. Sans clé, rien ne change et aucun bouton IA n'apparaît.</p>
 <h3>Activer</h3>
 <ol>
 <li>Clique sur le bouton <b>IA</b> en haut à droite.</li>
-<li>Choisis le <b>fournisseur</b> : Mistral, Gemini, Claude, OpenAI, ou un serveur privé compatible OpenAI.</li>
+<li>Choisis le <b>fournisseur</b> : Gemini (clé gratuite sur aistudio.google.com), Mistral, Claude, OpenAI ou un serveur privé compatible OpenAI. Mistral, Claude et OpenAI demandent un paiement à l'usage : une clé seule ne suffit pas (erreur 402).</li>
 <li>Colle ta <b>clé API</b>, puis clique sur <b>Charger la liste</b> et choisis un <b>modèle</b> dans la case « Modèle ».</li>
 <li>Coche la case de confirmation, puis <b>Tester la connexion</b> et <b>Enregistrer</b>. Le bouton IA devient vert quand l'IA est activée.</li>
 </ol>
@@ -355,17 +470,24 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 <li><b>Traitement de texte</b>, onglet <b>IA</b> : <b>Relire le texte</b>, <b>Simplifier la consigne</b>, <b>Adapter pour la lecture</b>, <b>Demande libre…</b> et <b>Rédiger à partir d'un prompt…</b> (tu décris le texte voulu, l'IA l'écrit, tu l'insères au curseur ou à la fin). L'action porte sur le texte sélectionné, ou sur tout le document si rien n'est sélectionné. Le résultat s'affiche dans une fenêtre : tu peux le modifier, le copier, remplacer la sélection ou l'insérer à la fin.</li>
 <li><b>Évaluations et QCM</b>, onglet Questions : <b>Proposer des questions à partir d'un texte</b>. Les questions proposées sont ajoutées comme QCM, à relire et à ajuster (barème, bonnes réponses).</li>
 <li><b>Évaluations et QCM</b>, sous chaque champ de texte (énoncé d'une question, texte d'une annexe, consignes) : une ligne <b>✦ IA</b> avec <b>Relire, Simplifier, Adapter, Demande…, Rédiger…</b>. Le résultat remplace le texte du champ ou s'ajoute à la suite, à ton choix.</li>
+<li><b>Fiches séances et séquences</b> : clique dans un champ de texte, la ligne <b>✦ IA</b> apparaît dessous. <b>Proposer</b> rédige un objectif, un déroulement d'étape ou une différenciation d'après ce que tu as déjà rempli. <b>Proposer un déroulement (IA)</b>, à côté des étapes, propose les étapes d'une séance entière avec leurs durées. L'IA ne propose rien pour les bilans ni pour les compétences du référentiel : elle pourrait les inventer.</li>
+</ul>
+<h3>Si ça ne marche pas</h3>
+<ul>
+<li><b>Service surchargé (503)</b> : l'outil réessaie deux fois tout seul. Si l'erreur persiste, attends quelques minutes ou choisis un autre modèle (version « lite »).</li>
+<li><b>Réponse incomplète</b> : le service s'est arrêté avant la fin. Le remplacement est bloqué pour protéger ton texte : clique sur « Relancer » ou travaille sur un passage plus court.</li>
+<li><b>Mise en forme</b> : dans le traitement de texte, « Remplacer la sélection » garde les titres, le gras et les listes si l'IA conserve le découpage en lignes. Sinon un message te prévient ; <kbd>Ctrl</kbd>+<kbd>Z</kbd> annule.</li>
 </ul>
 <h3>Modifier les instructions données à l'IA</h3>
 <p>Le fichier <code>prompts-ia.txt</code>, placé à côté de <code>index.html</code>, contient les instructions (« prompts ») : la rubrique <code>[general]</code> est envoyée à chaque demande, les autres correspondent aux boutons. Il se modifie avec un éditeur de texte. Si le fichier est absent, des instructions par défaut sont utilisées.</p>
-<p class="attention"><b>Données d'élèves :</b> les textes envoyés quittent l'ordinateur. N'envoie jamais de noms d'élèves, de copies ni de listes de classe. Les offres gratuites de Gemini et de Mistral peuvent réutiliser les textes envoyés. La clé API est gardée en clair dans le navigateur et n'est pas incluse dans la sauvegarde complète : ne l'enregistre pas sur un ordinateur partagé.</p>
+<p class="attention"><b>Données d'élèves :</b> les textes envoyés quittent l'ordinateur. N'envoie jamais de noms d'élèves, de copies ni de listes de classe. L'offre gratuite de Gemini peut réutiliser les textes envoyés. La clé API est gardée en clair dans le navigateur et n'est pas incluse dans la sauvegarde complète : ne l'enregistre pas sur un ordinateur partagé.</p>
 <p class="attention"><b>Albert (administration française)</b> ne peut pas être utilisé ici : son API refuse volontairement les appels directs depuis un navigateur (pas de CORS). Pour Albert, il faut passer par son site (albert.playground.etalab.gouv.fr) en copiant-collant les textes.</p>
 <p class="astuce">Si le test de connexion échoue avec « Connexion impossible », le réseau filtre peut-être le service, ou le serveur n'accepte pas les appels depuis une page web. Vérifie l'adresse et essaie un autre fournisseur.</p>
 </section>
 
 <section id="sauvegarde">
 <h2>Sauvegarde</h2>
-<p>Certaines données ne sont pas dans des fichiers mais <b>dans le navigateur</b> de l'ordinateur : tes classes, photos, plans de classe, tableaux blancs, signature, brouillons d'évaluations, de schémas et de jeux. Si le navigateur est réinitialisé ou si tu changes d'ordinateur, elles sont perdues.</p>
+<p>Certaines données ne sont pas dans des fichiers mais <b>dans le navigateur</b> de l'ordinateur : tes classes, photos, plans de classe, tableaux blancs, signature, séquences, évaluations, schémas et jeux. Si le navigateur est réinitialisé ou si tu changes d'ordinateur, elles sont perdues.</p>
 <ul>
 <li>Sur la page d'accueil, <b>Sauvegarde complète → Tout sauvegarder</b> réunit tout dans <b>un seul fichier</b>, à garder sur une clé USB ou dans tes documents.</li>
 <li><b>Restaurer une sauvegarde</b> recharge ce fichier. Attention : les données actuelles de l'appareil sont <b>remplacées</b> par celles de la sauvegarde, et les onglets ouverts sont fermés.</li>
@@ -383,8 +505,8 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 <p>C'est normal : la mise en page à l'écran est calculée par le navigateur. Le contenu, les styles et les tableaux sont conservés, mais les sauts de ligne et de page peuvent différer légèrement.</p>
 <h3>Comment mettre à jour la Boîte à outils ?</h3>
 <p>Si elle est installée depuis GitHub, la nouvelle version s'applique à la <b>deuxième ouverture</b> avec une connexion Internet : ferme l'application, rouvre-la, ferme-la, rouvre-la.</p>
-<h3>Où sont gardés mes brouillons ?</h3>
-<p>Dans le navigateur de cet ordinateur (pas dans un fichier). Voir la rubrique « Sauvegarde ».</p>
+<h3>Où sont gardés mes travaux ?</h3>
+<p>Dans le navigateur de cet ordinateur (pas dans un fichier). Voir « Retrouver ses travaux » et « Sauvegarde ».</p>
 <h3>Je ne vois pas une fonction décrite ici.</h3>
 <p>L'aide est mise à jour à la main : elle peut avoir un peu de retard sur la dernière version, ou ta version de la Boîte à outils n'est pas encore à jour (voir ci-dessus).</p>
 </section>
@@ -396,7 +518,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 </section>
 
 <div id="none">Aucun résultat. Essaie un autre mot (ex. « surligner », « compétences », « imprimer »).</div>
-<footer>Aide de la Boîte à outils · mise à jour le 18 décembre 2026</footer>
+<footer>Aide de la Boîte à outils · mise à jour le 22 décembre 2026</footer>
 </main></div>
 <script>
 const q = document.getElementById("q"), secs = [...document.querySelectorAll("main section")], links = [...document.querySelectorAll("nav a")];
