@@ -25,6 +25,8 @@ self.addEventListener("fetch", e => {
       }
       return res;
     }).catch(() => null);
+    // l'aide : dernière version tout de suite si Internet répond en moins de 3 s, sinon la copie gardée
+    if (cached && /aide\.html$/.test(new URL(req.url).pathname)) { e.waitUntil(update); return (await Promise.race([update.then(r => r && r.ok ? r : null), new Promise(r => setTimeout(r, 3000, null))])) || cached; }
     if (cached) { e.waitUntil(update); return cached; }
     return (await update) || new Response("Hors ligne", {status: 503});
   }));

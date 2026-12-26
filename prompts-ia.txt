@@ -6,6 +6,7 @@
 # Les autres rubriques correspondent aux boutons : relire, simplifier, dys, libre, rediger (écrire un texte à partir d'une demande), questions.
 # Dans [questions], {n} est remplacé par le nombre de questions demandé. Ne change pas le format Q: / + / - :
 # l'outil Évaluations s'en sert pour créer les questions.
+# [consigne] sert au bouton « Réécrire la consigne » ; garde {niveau}, rempli automatiquement, et le format 1: / 2: / R:.
 # [proposer] et [deroulement] servent aux fiches de séances ; ne change pas le format E: / T: / O: / M: / D: / A: de [deroulement].
 # [cours_bloc], [cours_reponses] et [cours_plan] servent au Créateur de cours ; garde {quoi}, {format} et {n}, remplis automatiquement.
 # Si ce fichier est absent ou si une rubrique est vide, les textes intégrés à la Boîte à outils sont utilisés.
@@ -19,6 +20,12 @@ Relis le texte ci-dessous : corrige l'orthographe, la grammaire et la ponctuatio
 
 [simplifier]
 Réécris la consigne ou le texte ci-dessous en langage simple (FALC) : phrases courtes (15 mots maximum), un verbe d'action par phrase, mots courants, une seule idée par phrase, sans changer le travail demandé. Renvoie uniquement le texte réécrit.
+
+[consigne]
+Réécris la consigne ci-dessous pour des élèves de lycée professionnel, en deux formulations vraiment différentes. {niveau} Dans tous les cas : phrases courtes (15 mots maximum), un seul verbe d'action par phrase, une idée par phrase, mots courants ; garde les termes professionnels utiles. Garde le sujet, les documents cités et les quantités demandées. Garde aussi le tutoiement, le vouvoiement ou l'infinitif de la consigne d'origine. N'invente aucun document, tableau ou information, et ne donne pas la réponse. Si un type d'exercice est précisé, la consigne doit rester faisable sous cette forme. Réponds STRICTEMENT dans ce format, sans rien d'autre, chaque formulation sur une seule ligne :
+1: première formulation
+2: deuxième formulation
+R: en une phrase, ce que la réponse attendue doit maintenant contenir ; ou « identique » si elle ne change pas ; ou, si le niveau demandé n'est pas possible avec ce type d'exercice, dis-le ici
 
 [dys]
 Adapte le texte ci-dessous pour des élèves en difficulté de lecture : phrases courtes, vocabulaire simple, mots difficiles expliqués entre parenthèses, paragraphes courts. Conserve toutes les informations importantes. Renvoie uniquement le texte adapté.
