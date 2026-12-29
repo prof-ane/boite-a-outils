@@ -403,7 +403,14 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 </ul>
 <h4>Plickers</h4>
 <ul>
-<li>Saisis chaque séance avec son barème, par exemple 6 sur 8. Les séances s'ajoutent jusqu'à un barème de <b>20</b>, puis la note compte dans la moyenne et la suivante commence.</li>
+<li><b>Avec le fichier de Plickers</b> (le plus rapide) : exporte les résultats en CSV depuis Plickers, puis <b>Ajouter une note</b>, <b>Plickers</b>, <b>Ouvrir un fichier Plickers (CSV)</b>. Le bouton <b>Importer</b> marche aussi. Chaque bonne réponse vaut un point.
+<ul>
+<li>Vérifie la classe, la matière et la date (le dernier jour de l'export par défaut). Décoche une série de questions si tu ne veux pas la compter.</li>
+<li>Les élèves sont reconnus par leur nom, ou leur prénom si Plickers ne donne que lui. En cas de doute (homonymes, carte « Guest »), choisis l'élève ou <b>Ignorer</b>. Ton choix est retenu, sauf pour les cartes « Guest ».</li>
+<li>Un élève qui n'a répondu à aucune question d'une série est considéré absent : la série est ignorée pour lui. S'il a répondu à une partie, les questions sans réponse comptent <b>faux</b>.</li>
+<li>Une question déjà importée n'est jamais comptée deux fois. Une question sans bonne réponse (sondage) n'est pas comptée.</li>
+</ul></li>
+<li><b>À la main</b> : saisis chaque séance avec son barème, par exemple 6 sur 8. Les séances s'ajoutent jusqu'à un barème de <b>20</b>, puis la note compte dans la moyenne et la suivante commence.</li>
 <li>Une séance à cheval est partagée : avec 11/14 puis 6/8, l'élève a 15,5/20, et 1,5/2 pour la note suivante.</li>
 <li>Laisse vide pour un élève absent : la séance est ignorée pour lui.</li>
 <li>En fin de semestre ou de trimestre, l'outil demande quoi faire des notes incomplètes : les <b>ramener sur 20 avec un coefficient réduit</b> (9/14 devient 12,9/20, coefficient 0,7) ou les ignorer. Clique sur le titre « Plickers » pour changer d'avis ou modifier une séance.</li>
