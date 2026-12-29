@@ -85,6 +85,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
   <a href="#classe">Outils de classe</a>
   <a href="#cours">Créateur de cours</a>
   <a href="#qcm">Évaluations et QCM</a>
+  <a href="#correcteur">Correcteur</a>
   <a href="#fiches">Fiches séances et séquences</a>
   <a href="#cahier">Cahier de texte</a>
   <a href="#schema">Schémas et cartes mentales</a>
@@ -357,13 +358,13 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 
 <section id="classe">
 <h2>Outils de classe</h2>
-<p>La barre de gauche donne accès à neuf modules. Commence par <b>Mes classes</b> : le tirage, les groupes, le plan et le suivi s'en servent. Le menu en haut de ces modules choisit la classe.</p>
+<p>La barre de gauche donne accès à dix modules. Commence par <b>Mes classes</b> : le tirage, les groupes, le plan, le suivi et les notes s'en servent. Le menu en haut de ces modules choisit la classe.</p>
 <h3>Mes classes</h3>
 <ul>
 <li><b>+ Nouvelle classe</b>, puis <b>Ajouter des élèves</b> : colle une liste, un élève par ligne (« DUPONT Léa », « Léa Dupont » ou « Dupont ; Léa »). Les doublons sont ignorés.</li>
 <li><b>Importer des photos</b> (trombinoscope) : si elles s'appellent « Prénom Nom.jpg », elles sont attribuées toutes seules. Une photo sans élève correspondant crée l'élève.</li>
 <li>Clique sur un élève pour modifier son nom, choisir ou prendre une photo, la recadrer, ou le supprimer.</li>
-<li><b>Exporter</b> enregistre la classe dans un fichier (élèves, photos, plan, oublis et retards) ; <b>Importer une classe</b> le recharge, par exemple sur un autre ordinateur.</li>
+<li><b>Exporter</b> enregistre la classe dans un fichier (élèves, photos, plan, oublis et retards, mais <b>pas les notes</b>) ; <b>Importer une classe</b> le recharge, par exemple sur un autre ordinateur.</li>
 </ul>
 <h3>Présents</h3>
 <p>Le bouton <b>Présents</b> (tirage, groupes, suivi) sert à indiquer les absents. Ils sont écartés du tirage, des groupes et du placement au hasard. La liste revient à zéro chaque jour.</p>
@@ -386,9 +387,42 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 <li>Choisis ce que tu notes en haut (matériel oublié, travail non fait, retard), puis <b>clique sur l'élève</b>. Tu peux préciser quoi, par exemple « Trousse ». « Annuler » reste proposé quelques secondes.</li>
 <li>Quand le <b>seuil d'alerte</b> est atteint, un message s'affiche avec les dates. Le bouton <b>⋯</b> montre l'historique de l'élève et permet de supprimer une saisie.</li>
 <li><b>Roue dentée</b> : ajoute, renomme, déplace ou supprime les éléments à noter, avec leur icône, leur seuil (0 = pas d'alerte) et les précisions proposées.</li>
-<li><b>Nouvelle période</b> (trimestre, semestre) : les compteurs repartent de zéro, l'historique est conservé. Possible pour toutes les classes en une fois.</li>
+<li>Les compteurs et les alertes repartent de zéro <b>tout seuls</b> au début de chaque semestre ou trimestre. L'historique est conservé. <b>Périodes</b> ouvre le réglage : semestres ou trimestres pour chaque classe, et leurs dates. C'est le même que dans « Notes ».</li>
 <li><b>Bilan</b> : tableau par période ou pour toute l'année, à imprimer ou à copier en texte.</li>
 </ul>
+<h3>Notes</h3>
+<p>Toutes les notes d'une classe, par matière et par période (semestre ou trimestre). Elles sont <b>masquées à l'ouverture</b>, au cas où ton écran serait projeté : clique sur <b>Afficher les notes</b>.</p>
+<ul>
+<li><b>Pour commencer</b> : ⚙ ouvre les réglages. Pour <b>chaque classe</b>, choisis <b>semestres</b> ou <b>trimestres</b>. Vérifie les dates, communes à toutes les classes, puis saisis tes <b>matières</b>.</li>
+<li><b>Notes du Correcteur</b> : elles arrivent avec son bouton « Exporter vers le tableau de bord ». Si tu as corrigé sur un autre appareil, ouvre le fichier <code>.notes.json</code> avec <b>Importer</b>.</li>
+<li><b>+ Ajouter une note</b> : devoir maison, exposé, Plickers ou autre. Choisis la matière, la date, le barème et le coefficient. <kbd>Entrée</kbd> passe à l'élève suivant. Tu peux aussi coller une colonne de notes copiée d'un tableur.</li>
+<li><b>Semestre ou trimestre</b> : chaque note se range d'après sa date. Tu peux aussi le choisir toi-même dans la fenêtre. Si la classe change ensuite de découpage, ses notes se rangent à nouveau d'après leur date.</li>
+<li>Clique sur une <b>note</b> pour lire ou écrire l'appréciation (point bleu). Clique sur le <b>titre</b> d'une colonne pour modifier ou supprimer le devoir.</li>
+<li><b>A</b> : absent, <b>D</b> : dispensé, <b>N</b> : non noté, <b>R</b> : non rendu. Ces codes ne comptent pas dans la moyenne. Pour qu'un devoir non rendu compte zéro, écris 0.</li>
+<li><b>Moyenne</b> : chaque note est ramenée sur 20, puis pondérée par son coefficient.</li>
+</ul>
+<h4>Plickers</h4>
+<ul>
+<li>Saisis chaque séance avec son barème, par exemple 6 sur 8. Les séances s'ajoutent jusqu'à un barème de <b>20</b>, puis la note compte dans la moyenne et la suivante commence.</li>
+<li>Une séance à cheval est partagée : avec 11/14 puis 6/8, l'élève a 15,5/20, et 1,5/2 pour la note suivante.</li>
+<li>Laisse vide pour un élève absent : la séance est ignorée pour lui.</li>
+<li>En fin de semestre ou de trimestre, l'outil demande quoi faire des notes incomplètes : les <b>ramener sur 20 avec un coefficient réduit</b> (9/14 devient 12,9/20, coefficient 0,7) ou les ignorer. Clique sur le titre « Plickers » pour changer d'avis ou modifier une séance.</li>
+</ul>
+<h4>Bonus</h4>
+<ul>
+<li><b>Bonus</b> : choisis l'élève, la matière et les points. Il attend le prochain contrôle dans cette matière, et le Correcteur propose de l'ajouter pendant l'export.</li>
+<li>Les points sont comptés sur 20 : pour un contrôle sur 10, 1 point devient 0,5.</li>
+</ul>
+<h4>Bilan par élève</h4>
+<p>Le bouton <b>Bilan par élève</b>, en haut à gauche, montre un élève à la fois, pour la matière et la période choisies. Clique sur un nom dans la liste pour changer d'élève.</p>
+<ul>
+<li><b>Moyenne</b> de l'élève, de la classe et des autres périodes.</li>
+<li><b>Progression</b> : les notes dans l'ordre des dates, ramenées sur 20. Clique sur un point pour lire l'appréciation. À partir de 4 notes, l'outil compare la moyenne des premières et des dernières.</li>
+<li><b>Compétences</b> : elles s'accumulent toute l'année, à partir des évaluations par compétences exportées du Correcteur. Tu vois le dernier niveau et la moyenne. Une compétence est reconnue par son intitulé : garde le même d'une évaluation à l'autre.</li>
+<li><b>Suivi</b> : ce que tu as noté dans « Oublis et retards » pendant la période, toutes matières confondues.</li>
+<li><b>Appréciation</b> : 250 caractères au maximum, enregistrée toute seule, une par matière et par période. <b>Copier</b> la met dans le presse-papiers.</li>
+</ul>
+<p class="attention">Les notes sont dans « Tout sauvegarder ». Supprimer un élève ou une classe efface aussi ses notes et ses appréciations.</p>
 <h3>Minuteur et chrono</h3>
 <ul>
 <li><b>Minuteur</b> : durées toutes prêtes de 1 à 45 min, ou à écrire (7, 7:30 ou 1:15:00), <b>+1 min</b>, sonnerie à la fin. Il continue si tu changes de module : un petit rappel reste affiché, clique dessus pour y revenir.</li>
@@ -547,6 +581,30 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 <li><b>Sujet</b> ou <b>Corrigé</b> ; <b>Deux versions A et B</b> (questions mélangées ; les parties, situations et sauts gardent leur place, et une question reste après la situation qui la précède) ; <b>Version DYS</b> (gros caractères, interligne élargi).</li>
 <li><b>Imprimer / PDF</b>, ou <b>Ouvrir dans le traitement de texte</b> pour retoucher le sujet avant impression.</li>
 </ul>
+<h3>Préparer pour le correcteur</h3>
+<p>Coche <b>Préparer pour le correcteur</b> au-dessus de l'aperçu si tu comptes scanner les copies pour les corriger avec l'outil correcteur. Le sujet est découpé en pages fixes, avec un QR code et quatre repères noirs sur chacune. Seul le sujet élève est imprimé : ni corrigé, ni grille de compétences.</p>
+<h4>Quelles copies ?</h4>
+<ul>
+<li><b>Une copie par élève</b> (conseillé) : clique sur <b>Choisir les élèves…</b>, puis reprends une classe du trombinoscope ou colle une liste. Le nom est imprimé sur chaque page, avec un numéro d'exemplaire. Deux copies sans nom sont ajoutées, réglable.</li>
+<li><b>Copies numérotées, sans nom</b> : l'élève écrit son nom.</li>
+<li><b>Un seul sujet, à photocopier</b> : le correcteur ne pourra pas rassembler tout seul les pages mélangées.</li>
+</ul>
+<h4>Versions et élèves DYS</h4>
+<ul>
+<li><b>Versions</b> : tous en A, ou alterner A et B. Tu peux changer la version d'un élève dans la liste.</li>
+<li><b>Élève DYS</b> : coche la case, et sa copie sort en gros caractères, à sa place dans le paquet. Le mot « DYS » n'est pas imprimé. Pour une classe du trombinoscope, ces cases sont retenues sur cet appareil seulement. Elles ne sont ni dans l'évaluation, ni dans la sauvegarde complète.</li>
+<li><b>Aperçu</b> : choisis un élève pour voir sa copie avant d'imprimer.</li>
+</ul>
+<h4>Imprimer</h4>
+<ul>
+<li>Enregistre d'abord le <b>fichier pour le correcteur</b> (<code>.scan.json</code>). Il contient les noms, les réponses attendues et la version de chaque élève, donc aussi qui a une version DYS. <b>Garde-le sur tes appareils</b> : pas de mail, pas d'IA, pas de GitHub.</li>
+<li>L'évaluation est aussi <b>transmise au Correcteur</b> de cet appareil : tu la retrouves dans « Évaluations prêtes à corriger ». Garde quand même le fichier : il sert à corriger sur un autre appareil.</li>
+<li><b>Recto verso</b> : chaque copie commence sur un recto. Si elle a un nombre impair de pages, son dernier verso reste vide.</li>
+<li>Sans liste d'élèves, indique la <b>classe</b> : elle est imprimée sur la copie et permet de distinguer deux classes. Imprime un paquet par classe, et ne photocopie pas le sujet d'une classe pour une autre.</li>
+<li>Si tu changes le sujet ou la liste, tout le paquet est à réimprimer, avec un nouveau fichier.</li>
+<li>Les noms ne sont pas enregistrés dans l'évaluation. Si tu fermes l'outil, choisis à nouveau la classe.</li>
+</ul>
+<p class="attention">Imprime toujours à l'échelle <b>100 %</b> (« Taille réelle »), jamais « Ajuster à la page ». Fais un essai avec une copie avant d'imprimer toute la classe.</p>
 <h3>Évaluation par compétences</h3>
 <ol>
 <li>Dans <b>Réglages</b>, choisis « Par compétences ». Une liste de compétences apparaît : <b>+ Ajouter une compétence</b>, saisis l'intitulé. Cette liste est conservée pour toutes tes évaluations.</li>
@@ -566,6 +624,96 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 <li>Chaque évaluation est conservée automatiquement dans <b>Mes évaluations</b> (voir « Retrouver ses travaux »). <b>Enregistrer</b> crée en plus un fichier <code>.qcm.json</code>.</li>
 </ul>
 <p class="astuce">Une évaluation peut être liée à une séance : voir « Fiches séances et séquences ». Pour faire proposer des questions par une IA, voir « Assistant IA ».</p>
+</section>
+
+<section id="correcteur">
+<h2>Correcteur</h2>
+<p>Il range les copies scannées d'une évaluation, puis t'aide à les corriger question par question. L'évaluation doit être imprimée avec l'option <b>« Préparer pour le correcteur »</b> (voir « Évaluations et QCM »).</p>
+<h3>Scanner les copies</h3>
+<ul>
+<li>Réglages conseillés : <b>300 ppp, en couleur, taille réelle (1:1)</b>, au format PDF. Évite le noir et blanc.</li>
+<li>Fais <b>un seul PDF</b> pour toute la pile. Si les copies sont numérotées ou nominatives, les pages peuvent être mélangées. Sinon, garde les pages de chaque copie ensemble et dans l'ordre.</li>
+<li>Les pages blanches sont ignorées.</li>
+</ul>
+<h3>Ranger les copies (écran Copies)</h3>
+<ol>
+<li>Si l'évaluation a été préparée <b>sur cet appareil</b>, elle est déjà dans la liste <b>« Évaluations prêtes à corriger »</b> : clique sur <b>Corriger</b>, puis choisis le PDF scanné. Vérifie la classe et la date : chaque scan va avec sa propre impression.</li>
+<li>Si elle vient d'<b>un autre appareil</b> : <b>Ouvrir le .scan.json</b>, le fichier enregistré au moment d'imprimer, puis <b>Ouvrir le PDF scanné</b>.</li>
+<li><b>Ajouter un autre scan</b> complète la pile, par exemple pour un élève absent.</li>
+<li>Vérifie le nom de chaque copie. Si elles ont été imprimées sans nom, choisis l'élève dans la case. Le bouton <b>Liste de la classe</b> sert à coller les noms, un par ligne.</li>
+<li>Traite les <b>pages à classer</b> : QR code illisible, page en double, feuille sans QR code ou autre évaluation. <b>Voir et classer</b> permet de choisir la copie et la page, ou « Feuille supplémentaire ».</li>
+<li>Une page absente est signalée en orange. <b>Voir</b> montre les pages d'une copie ; <b>Retirer</b> efface la copie et sa correction.</li>
+</ol>
+<h3>Corriger (écran Correction)</h3>
+<p>Tu corriges la même question sur toutes les copies, puis tu passes à la suivante. La réponse attendue est affichée à droite.</p>
+<table>
+<tr><th>Touche</th><th>Action</th></tr>
+<tr><td>Chiffres</td><td>Saisir les points (évaluation par points)</td></tr>
+<tr><td><kbd>N</kbd> <kbd>I</kbd> <kbd>S</kbd> <kbd>T</kbd></td><td>Choisir NT, I, S ou TS (évaluation par compétences)</td></tr>
+<tr><td><kbd>V</kbd></td><td>Non traité</td></tr>
+<tr><td><kbd>Entrée</kbd></td><td>Valider et passer à la copie suivante</td></tr>
+<tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>Copie précédente ou suivante, sans valider</td></tr>
+</table>
+<ul>
+<li><b>QCM et Vrai ou faux</b> : l'outil repère les croix et propose une note, <b>à valider</b>. En cas de doute (rature, croix mal placée), il te laisse décider.</li>
+<li><b>Page entière</b> : utile si l'élève a écrit en dehors de la zone.</li>
+<li>Les numéros en haut mènent à une question, ceux du bas à une copie. Tu peux corriger dans l'ordre que tu veux et revenir sur une note.</li>
+</ul>
+<h3>Les motifs (« Pourquoi ? »)</h3>
+<p>Ils sont facultatifs. Ils apparaissent dans les remarques de la fiche et rendent les appréciations de l'IA plus précises.</p>
+<ul>
+<li><b>Non traité</b> : pas de réponse.</li>
+<li><b>Faux</b> : réponse complètement fausse. Ce motif est coché tout seul pour 0 ou NT.</li>
+<li><b>Partiellement faux</b> : la réponse contient une erreur.</li>
+<li><b>Incomplet</b> : c'est juste, mais il en manque.</li>
+<li><b>Non justifié</b> : l'explication manque.</li>
+<li><b>Consigne mal comprise</b> : réponse à côté de la question.</li>
+</ul>
+<h3>Fiches et bilan</h3>
+<ul>
+<li><b>Fiches</b> : une fiche par copie terminée, avec la note, le détail, ce qui est réussi, ce qui est à retravailler et l'appréciation. Tu peux écrire l'appréciation toi-même. <b>Imprimer</b> sort toutes les fiches.</li>
+<li><b>Bilan</b> : moyenne, médiane, réussite par question et par compétence, points à reprendre en classe et liste des notes. <b>Exporter en tableur (CSV)</b> enregistre les notes et les appréciations.</li>
+</ul>
+<h3>Exporter vers le tableau de bord</h3>
+<p>Dans l'écran <b>Fiches</b>, quand toutes les copies sont corrigées, ce bouton envoie les notes, les appréciations validées et les niveaux de compétences dans « Outils de classe », « Notes ». Rien ne passe par Internet.</p>
+<ol>
+<li>Choisis la <b>classe</b>, la <b>matière</b>, la date et le <b>coefficient</b>.</li>
+<li>Si un nom n'est pas reconnu, choisis l'élève dans la liste. Pour chaque élève <b>sans copie</b>, choisis absent, dispensé, non noté ou non rendu.</li>
+<li>Si un élève a un <b>bonus</b>, ajoute-le ou garde-le pour la prochaine fois. Si le total dépasse le barème, un message te le signale : mets la note maximale (le reste est perdu), garde le bonus, ou jette-le.</li>
+</ol>
+<ul>
+<li>La fiche affiche ensuite la note avec le bonus. <b>Exporte donc avant d'imprimer les fiches.</b> Le bilan et le tableur du correcteur restent sans bonus.</li>
+<li>Si tu changes une note après coup, exporte à nouveau : les notes sont remplacées, sans doublon, et le bonus n'est pas compté deux fois. Une appréciation modifiée dans le tableau de bord est remplacée elle aussi.</li>
+<li><b>Tu fais le suivi sur un autre appareil ?</b> Clique sur <b>Enregistrer un fichier pour l'autre appareil</b>, puis ouvre-le là-bas dans « Notes », <b>Importer</b>. La classe doit exister sur cet appareil. Les bonus y sont traités à l'import, donc la fiche imprimée ici ne les montre pas. Ce fichier contient des noms et des notes : garde-le sur une clé, pas dans un mail.</li>
+</ul>
+<h3>Appréciations proposées par l'IA (facultatif)</h3>
+<p>Il faut une connexion et une clé enregistrée avec le bouton <b>IA</b> (voir « Assistant IA »). Sans cela, tout le reste fonctionne.</p>
+<ol>
+<li>Quand la première copie est entièrement corrigée, l'outil montre <b>le texte exact qui va partir</b>. Tu choisis d'activer ou non l'envoi automatique pour cette évaluation.</li>
+<li>Ensuite, une copie est prise en compte dès que <b>toutes ses questions sont validées</b>, quel que soit l'ordre. Les copies partent par groupes de 10, puis le reste à la fin.</li>
+<li>Après la dernière copie, l'écran <b>Fiches</b> s'ouvre. Chaque proposition est dans la case « Appréciation », en orange. Corrige le texte si besoin, puis clique sur <b>Valider</b> (<kbd>Ctrl</kbd>+<kbd>Entrée</kbd>).</li>
+</ol>
+<ul>
+<li><b>Seuls les textes validés</b> s'impriment et vont dans le tableur.</li>
+<li><b>Refuser</b> écarte la proposition ; <b>En demander une autre</b> relance l'IA pour cette copie.</li>
+<li>Si tu as écrit ton propre texte, la copie n'est pas envoyée. Tu peux <b>demander quand même une proposition</b> : elle s'affiche à part, et <b>Ajouter à la suite</b> la place après ton texte, sans le remplacer.</li>
+<li>Si tu <b>changes une note</b>, une nouvelle proposition est demandée. Un texte déjà validé ou retouché est gardé, avec un avertissement.</li>
+<li>Sans envoi automatique, le bouton <b>Proposer les appréciations</b> envoie les copies terminées, après t'avoir montré le texte. <b>Arrêter l'envoi automatique</b> le coupe à tout moment.</li>
+<li>En cas de coupure ou de quota atteint, ce qui est reçu est gardé : clique sur <b>Reprendre l'envoi</b>. Si l'IA oublie une copie, le bouton <b>Redemander</b> apparaît sur sa fiche.</li>
+</ul>
+<h3>Ce qui part vers l'IA</h3>
+<ul>
+<li><b>Partent</b> : le sujet, les réponses attendues, les points ou les niveaux et les motifs, avec un numéro tiré au hasard pour chaque copie. <b>Ne partent pas</b> : les noms, la classe, la version, les images et tes appréciations. <b>Voir ce qui est parti</b> garde la trace des derniers envois.</li>
+<li>Avant chaque envoi, l'outil cherche les noms des élèves, la classe et un établissement dans le texte. S'il en trouve, il bloque l'envoi. <b>Retirer ces mots</b> les remplace par […] dans le texte envoyé ; <b>autoriser</b> convient si le prénom est celui d'un personnage du sujet.</li>
+<li>Ce contrôle ne reconnaît pas tout (un surnom, par exemple) : relis bien le texte du premier envoi.</li>
+</ul>
+<h3>Reprendre ou supprimer une correction</h3>
+<ul>
+<li>Le travail est enregistré tout seul dans ce navigateur. Une évaluation commencée quitte la liste des évaluations prêtes. Le bouton <b>Accueil</b> du correcteur affiche « Mes corrections » : <b>Ouvrir</b> ou <b>Supprimer</b>.</li>
+<li><b>Retirer</b> enlève une évaluation prête de la liste, sans toucher à l'évaluation d'origine.</li>
+<li><b>Sauvegarder</b> crée un fichier <code>.corr.json</code>. <b>Reprendre une sauvegarde</b> le recharge, sur cet ordinateur ou sur un autre. C'est aussi le moyen de récupérer des corrections faites avec l'ancien fichier séparé.</li>
+</ul>
+<p class="attention">Les copies ne sont <b>pas</b> dans « Tout sauvegarder », car les images sont lourdes. Utilise le bouton <b>Sauvegarder</b> du correcteur. Ce fichier contient des noms et des copies d'élèves : garde-le dans un endroit sûr.</p>
 </section>
 
 <section id="fiches">
@@ -683,6 +831,9 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 <li><b>Fiches séances et séquences</b> : clique dans un champ de texte, la ligne <b>✦ IA</b> apparaît dessous. <b>Proposer</b> rédige un objectif, un déroulement d'étape ou une différenciation d'après ce que tu as déjà rempli. <b>Proposer un déroulement (IA)</b>, à côté des étapes, propose les étapes d'une séance entière avec leurs durées. L'IA ne propose rien pour les bilans ni pour les compétences du référentiel : elle pourrait les inventer.</li>
 <li><b>Créateur de cours</b> : <b>✦ Assistant IA</b> (trame de cours ou activité), <b>✦ Remplir avec l'IA…</b> dans un bloc, <b>✦ Proposer les réponses</b> et la barre ✦ IA sous les champs. Le détail est dans la rubrique « Créateur de cours ».</li>
 </ul>
+<ul>
+<li><b>Correcteur</b>, écran Fiches : des appréciations proposées, à relire. Voir la rubrique « Correcteur ».</li>
+</ul>
 <p>Les autres outils n'utilisent pas l'IA.</p>
 <h3>Que fait chaque bouton de la barre ?</h3>
 <ul>
@@ -707,11 +858,11 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 
 <section id="sauvegarde">
 <h2>Sauvegarde</h2>
-<p>Certaines données ne sont pas dans des fichiers mais <b>dans le navigateur</b> de l'ordinateur : tes classes, photos, plans de classe, tableaux blancs, oublis et retards, signature, cours et modèles de cours, séquences, évaluations, schémas, jeux et cahier de texte. Si le navigateur est réinitialisé ou si tu changes d'ordinateur, elles sont perdues.</p>
+<p>Certaines données ne sont pas dans des fichiers mais <b>dans le navigateur</b> de l'ordinateur : tes classes, photos, plans de classe, tableaux blancs, oublis et retards, signature, cours et modèles de cours, séquences, évaluations, schémas, jeux, cahier de texte, évaluations prêtes à corriger et notes. Si le navigateur est réinitialisé ou si tu changes d'ordinateur, elles sont perdues.</p>
 <ul>
 <li>Sur la page d'accueil, <b>Sauvegarde complète → Tout sauvegarder</b> réunit tout dans <b>un seul fichier</b>, à garder sur une clé USB ou dans tes documents.</li>
 <li><b>Restaurer une sauvegarde</b> recharge ce fichier. Attention : les données actuelles de l'appareil sont <b>remplacées</b> par celles de la sauvegarde, et les onglets ouverts sont fermés.</li>
-<li>Ne sont <b>pas</b> dans la sauvegarde : la clé API de l'IA et les polices que tu as ajoutées.</li>
+<li>Ne sont <b>pas</b> dans la sauvegarde : la clé API de l'IA, les polices que tu as ajoutées et les copies du Correcteur (il a son propre bouton « Sauvegarder »).</li>
 </ul>
 <p class="attention">Fais une sauvegarde régulièrement (par exemple à chaque vacances). Elle contient des données d'élèves : garde-la dans un endroit sûr et ne la partage pas.</p>
 </section>
@@ -743,7 +894,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 </section>
 
 <div id="none">Aucun résultat. Essaie un autre mot (ex. « surligner », « compétences », « imprimer »).</div>
-<footer>Aide de la Boîte à outils · mise à jour le 28 décembre 2026</footer>
+<footer>Aide de la Boîte à outils · mise à jour le 29 décembre 2026</footer>
 </main></div>
 <script>
 const q = document.getElementById("q"), secs = [...document.querySelectorAll("main section")], links = [...document.querySelectorAll("nav a")];
