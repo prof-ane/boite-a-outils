@@ -149,7 +149,8 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 
 <h3>Fichier</h3>
 <ul>
-<li><b>Nouveau ▾</b> : document vierge ou modèle (Compte rendu de visite, Fiche de séquence, Fiche d'activité élève, Évaluation avec grille de compétences, Courrier).</li>
+<li><b>Nouveau ▾</b> : document vierge, ou l'un des six modèles : CV, lettre de motivation, rapport de stage, exposé, fiche de révision, analyse d'une situation.</li>
+<li>Dans un modèle, le <b>texte gris</b> indique quoi écrire. Clique dessus : il se sélectionne en entier, et ton texte le remplace en noir. Supprime les textes gris qui restent avant d'imprimer. Dans le rapport et l'exposé, la table des matières se met à jour toute seule quand tu enregistres ou que tu imprimes.</li>
 <li><b>Enregistrer</b> (<kbd>Ctrl</kbd>+<kbd>S</kbd>) enregistre en .docx. <b>Enregistrer sous ▾</b> propose Word (.docx), LibreOffice (.odt), PDF (via l'impression), page web (.html) et texte brut (.txt).</li>
 <li><b>Imprimer / PDF</b> (<kbd>Ctrl</kbd>+<kbd>P</kbd>) : pour créer un PDF, choisis « Enregistrer au format PDF » comme imprimante.</li>
 <li><b>Renommer</b> change le nom du document.</li>
@@ -428,6 +429,21 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 <li><b>Compétences</b> : elles s'accumulent toute l'année, à partir des évaluations par compétences exportées du Correcteur. Tu vois le dernier niveau et la moyenne. Une compétence est reconnue par son intitulé : garde le même d'une évaluation à l'autre.</li>
 <li><b>Suivi</b> : ce que tu as noté dans « Oublis et retards » pendant la période, toutes matières confondues.</li>
 <li><b>Appréciation</b> : 250 caractères au maximum, enregistrée toute seule, une par matière et par période. <b>Copier</b> la met dans le presse-papiers.</li>
+</ul>
+<h4>Appréciations de période proposées par l'IA (facultatif)</h4>
+<p>Il faut une connexion et une clé enregistrée avec le bouton <b>IA</b> (voir « Assistant IA »).</p>
+<ol>
+<li>Dans <b>Bilan par élève</b>, choisis la classe, la matière et la période, puis clique sur <b>Proposer les appréciations</b>. Seuls les élèves qui ont une note et pas encore d'appréciation sont concernés.</li>
+<li>L'outil montre <b>le texte exact qui va partir</b>. Relis-le, puis clique sur <b>Envoyer</b>. Les élèves partent par groupes de 10.</li>
+<li>Les propositions arrivent en orange. Corrige le texte si besoin, puis <b>Valider</b> (<kbd>Ctrl</kbd>+<kbd>Entrée</kbd>), <b>Refuser</b> ou <b>En demander une autre</b>. Un point orange signale les élèves à relire.</li>
+</ol>
+<ul>
+<li><b>Partent</b> : la matière, la période, les notes sur 20, les niveaux de compétences et les appréciations des devoirs, avec un numéro tiré au hasard. <b>Ne partent pas</b> : les noms, la classe et les absences.</li>
+<li>Les noms des élèves, de la classe et d'un établissement trouvés dans tes remarques sont remplacés par […]. Un surnom ou un détail personnel ne serait pas repéré : relis bien.</li>
+<li>Un élément du suivi (matériel, bavardage…) est signalé seulement si son <b>seuil d'alerte</b> est atteint pendant la période. Le seuil se règle avec la roue dentée de « Oublis et retards ». Sans seuil, il n'est jamais mentionné.</li>
+<li>L'IA doit écrire en tournure neutre et non genrée. L'outil signale un « vous », un « il », un « elle » ou un chiffre, mais pas tous les accords : vérifie-les.</li>
+<li>Au-delà de 250 caractères, l'outil demande une fois à l'IA de raccourcir. Tu ne peux pas valider un texte trop long.</li>
+<li>Ton propre texte n'est jamais remplacé sans ton accord. En cas de coupure ou de quota atteint, ce qui est reçu est gardé.</li>
 </ul>
 <p class="attention">Les notes sont dans « Tout sauvegarder ». Supprimer un élève ou une classe efface aussi ses notes et ses appréciations.</p>
 <h3>Minuteur et chrono</h3>
@@ -840,6 +856,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding-bottom:30px}
 </ul>
 <ul>
 <li><b>Correcteur</b>, écran Fiches : des appréciations proposées, à relire. Voir la rubrique « Correcteur ».</li>
+<li><b>Outils de classe</b>, « Notes », Bilan par élève : une appréciation de semestre ou de trimestre, à relire.</li>
 </ul>
 <p>Les autres outils n'utilisent pas l'IA.</p>
 <h3>Que fait chaque bouton de la barre ?</h3>
